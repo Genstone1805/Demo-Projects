@@ -1,0 +1,1793 @@
+<html>
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin="">
+  <!-- Fonts start-->
+  <link rel="stylesheet"
+    data-href="https://fonts.googleapis.com/css?family=Inter:100,200,300,regular,500,600,700,800,900&amp;display=swap"
+    data-optimized-fonts="true">
+  <link rel="stylesheet"
+    data-href="https://fonts.googleapis.com/css?family=Libre%20Caslon%20Text:regular,italic,700&amp;display=swap"
+    data-optimized-fonts="true">
+  <link rel="stylesheet"
+    data-href="https://fonts.googleapis.com/css?family=Quicksand:300,regular,500,600,700&amp;display=swap"
+    data-optimized-fonts="true">
+  <link rel="stylesheet"
+    data-href="https://fonts.googleapis.com/css?family=Space%20Mono:regular,italic,700,700italic&amp;display=swap"
+    data-optimized-fonts="true">
+  <link rel="stylesheet"
+    data-href="https://fonts.googleapis.com/css?family=Inter:100,200,300,regular,500,600,700,800,900&amp;display=swap"
+    data-optimized-fonts="true">
+  <link rel="stylesheet"
+    data-href="https://fonts.googleapis.com/css?family=Instrument%20Serif:regular,italic&amp;display=swap"
+    data-optimized-fonts="true">
+  <link rel="stylesheet"
+    data-href="https://fonts.googleapis.com/css?family=Libre%20Caslon%20Text:regular,italic,700&amp;display=swap"
+    data-optimized-fonts="true">
+  <link rel="stylesheet"
+    data-href="https://fonts.googleapis.com/css?family=Space%20Mono:regular,italic,700,700italic&amp;display=swap"
+    data-optimized-fonts="true">
+  <link rel="stylesheet"
+    data-href="https://fonts.googleapis.com/css?family=Quicksand:300,regular,500,600,700&amp;display=swap"
+    data-optimized-fonts="true">
+  <link rel="stylesheet" data-href="https://fonts.googleapis.com/css?family=Aclonica:regular&amp;display=swap"
+    data-optimized-fonts="true">
+  <link rel="stylesheet"
+    href="https://fonts.googleapis.com/css?family=Inter:100,200,300,regular,500,600,700,800,900&amp;display=swap">
+  <link rel="stylesheet"
+    href="https://fonts.googleapis.com/css?family=Libre%20Caslon%20Text:regular,italic,700&amp;display=swap">
+  <link rel="stylesheet"
+    href="https://fonts.googleapis.com/css?family=Quicksand:300,regular,500,600,700&amp;display=swap">
+  <link rel="stylesheet"
+    href="https://fonts.googleapis.com/css?family=Space%20Mono:regular,italic,700,700italic&amp;display=swap">
+  <link rel="stylesheet"
+    href="https://fonts.googleapis.com/css?family=Instrument%20Serif:regular,italic&amp;display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Aclonica:regular&amp;display=swap">
+
+  <!-- fonts end -->
+
+  <title>Anki Remote</title>
+  <meta name="description"
+    content="Anki Remote makes Anki fast and fun.  Anki Remote setup only takes 10 seconds. Students from 200+ schools use the Anki Clicker and Anki Controller">
+  <link rel="icon"
+    href="https://image.typedream.com/cdn-cgi/image/width=144,height=144,quality=100,fit=crop/https://api.typedream.com/v0/document/public/997a001b-13f3-4394-8731-4d09a4d9e94d/2QS6XBdoMJdnETWxj9C510oGG37_Untitled_design_4_.png">
+  <link rel="apple-touch-icon"
+    href="https://image.typedream.com/cdn-cgi/image/width=144,height=144,quality=100,fit=crop/https://api.typedream.com/v0/document/public/997a001b-13f3-4394-8731-4d09a4d9e94d/2QS6XBdoMJdnETWxj9C510oGG37_Untitled_design_4_.png">
+  <meta property="og:url" content="https://www.ankiremote.com/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Anki Remote">
+  <meta property="og:description"
+    content="Anki Remote makes Anki fast and fun.  Anki Remote setup only takes 10 seconds. Students from 200+ schools use the Anki Clicker and Anki Controller">
+  <meta property="og:site_name" content="Anki Remote">
+  <meta property="og:image"
+    content="https://api.typedream.com/v0/document/public/997a001b-13f3-4394-8731-4d09a4d9e94d/2QoLRDHgcWeC8vFKNT5hbfdIxTB_07.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@ankiremote">
+  <meta name="twitter:title" content="Anki Remote">
+  <meta name="twitter:description"
+    content="Anki Remote makes Anki fast and fun.  Anki Remote setup only takes 10 seconds. Students from 200+ schools use the Anki Clicker and Anki Controller">
+  <meta name="twitter:image"
+    content="https://api.typedream.com/v0/document/public/997a001b-13f3-4394-8731-4d09a4d9e94d/2QoL7Uu2PKez0zJwue0fmozHnta_Anki_Remote_Hero.png">
+  <meta name="facebook-domain-verification" content="gr18y1j9780r3joel1damh34qq800j">
+  <link rel="preload" as="image"
+    imagesrcset="https://image.typedream.com/cdn-cgi/image/width=640,format=auto,fit=scale-down,quality=100/https://api.typedream.com/v0/document/public/2FvXmArQqIq17Q21f3UNxGuZWDj_Dot_background.png?bucket=document 640w, https://image.typedream.com/cdn-cgi/image/width=750,format=auto,fit=scale-down,quality=100/https://api.typedream.com/v0/document/public/2FvXmArQqIq17Q21f3UNxGuZWDj_Dot_background.png?bucket=document 750w, https://image.typedream.com/cdn-cgi/image/width=828,format=auto,fit=scale-down,quality=100/https://api.typedream.com/v0/document/public/2FvXmArQqIq17Q21f3UNxGuZWDj_Dot_background.png?bucket=document 828w, https://image.typedream.com/cdn-cgi/image/width=1080,format=auto,fit=scale-down,quality=100/https://api.typedream.com/v0/document/public/2FvXmArQqIq17Q21f3UNxGuZWDj_Dot_background.png?bucket=document 1080w, https://image.typedream.com/cdn-cgi/image/width=1200,format=auto,fit=scale-down,quality=100/https://api.typedream.com/v0/document/public/2FvXmArQqIq17Q21f3UNxGuZWDj_Dot_background.png?bucket=document 1200w, https://image.typedream.com/cdn-cgi/image/width=1920,format=auto,fit=scale-down,quality=100/https://api.typedream.com/v0/document/public/2FvXmArQqIq17Q21f3UNxGuZWDj_Dot_background.png?bucket=document 1920w, https://image.typedream.com/cdn-cgi/image/width=2048,format=auto,fit=scale-down,quality=100/https://api.typedream.com/v0/document/public/2FvXmArQqIq17Q21f3UNxGuZWDj_Dot_background.png?bucket=document 2048w, https://image.typedream.com/cdn-cgi/image/width=3840,format=auto,fit=scale-down,quality=100/https://api.typedream.com/v0/document/public/2FvXmArQqIq17Q21f3UNxGuZWDj_Dot_background.png?bucket=document 3840w"
+    imagesizes="100vw" fetchpriority="high">
+  <meta name="next-head-count" content="32">
+  <meta http-equiv="Accept-CH" content="DPR, Viewport-Width, Width">
+
+  <!-- style start -->
+  <link rel="stylesheet" href="./assets/app-bd6e5d6fd2d932cd.css">
+  <link rel="stylesheet" href="./assets/app-596516fd51c0b901.css">
+  <!-- style ends -->
+
+  <!-- script start -->
+  <noscript data-n-css="">
+  </noscript>
+  <!-- <script defer="" nomodule=""
+    src="./assets/app-polyfills-c67a75d1b6f99dc8.js"></script> -->
+  <!-- <script src="./assets/app-buildManifest.js" defer=""></script> -->
+  <!-- <script src="./assets/app-ssgManifest.js" defer=""></script> -->
+  <!-- <script defer="" src="./assets/app-3428.43c2971a7bcfe0f2.js"></script> -->
+  <script defer="" src="./assets/app-scripts.js"></script>
+  <script defer="" src="./assets/app-8070-b455d31b248b2b1a.js"></script>
+  <script defer="" src="./assets/app-5635-06a46e488a7b390c.js"></script>
+  <script defer="" src="./assets/app-4455.84efc5b141b2eed6.js"></script>
+  <script defer="" src="./assets/app-7671-0804d750c53cce45.js"></script>
+  <script defer="" src="./assets/app-5738.66eb8b6673c6b4d3.js"></script>
+  <script src="./assets/app-webpack-0b8dc569df8ad09e.js" defer=""></script>
+  <script src="./assets/app-framework-0a892af99d0986b4.js" defer=""></script>
+  <script src="./assets/app-main-3ae0ab5644307684.js" defer=""></script>
+  <script src="./assets/app-_app-f3c313c4f1abf822.js" defer=""></script>
+  <script src="./assets/app-8bd53eb9-a30f8ab05608ac81.js" defer=""></script>
+  <script src="./assets/app-9236-19170b52f82f2dfd.js" defer=""></script>
+  <script src="./assets/app-2507-dc4b031a429b363f.js" defer=""></script>
+  <script src="./assets/app-196-427c2c804712681b.js" defer=""></script>
+  <script src="./assets/app-8910-7859dcab159e755e.js" defer=""></script>
+  <script src="./assets/app-296-922081e09b0e9db4.js" defer=""></script>
+  <script src="./assets/app-582132f6fc6ac233.js" defer=""></script>
+  <!-- script ends -->
+</head>
+
+<body>
+  <div id="__APP">
+    <div class="typedream content slate-root _1buablx0 _1buablx5" style="min-height:100vh">
+      <nav id="td-navbar" class="_1fk5aj50 _1fk5aj52 _1fk5aj56 slate-navbar" role="navigation"
+        aria-label="main navigation" style="position:relative;max-height:60px;height:60px;max-width:100vw;width:100%">
+        <div class="_1fk5aj57">
+          <div><a href="/" class="_1gp96k1 _1gp96k0">
+              <div class="_1gp96k2 navbar-select-logo" role="button" tabindex="0"><img
+                  src="https://api.typedream.com/v0/document/public/997a001b-13f3-4394-8731-4d09a4d9e94d/2p4lmOCYkvOcYIC6edPuaP6EwIo_Anki_Remote_logo-C_copy.png"
+                  style="height:28px" alt="website logo"></div><span class=""></span>
+            </a></div><span role="button" class="_1fk5aj5a" tabindex="0" aria-label="Open menu"
+            aria-expanded="false"><span class="_1fk5aj5b" aria-hidden="true"></span><span class="_1fk5aj5b"
+              aria-hidden="true"></span><span class="_1fk5aj5b" aria-hidden="true"></span></span>
+        </div>
+        <div class="_1fk5aj58">
+          <div class="miq55g1 miq55g2" role="none" contenteditable="false"><a href="/our-focus"
+              style="color:var(--text-sharp)" class="">Our Focus</a></div>
+          <div class="miq55g1 miq55g2" role="none" contenteditable="false"><a href="/faq"
+              style="color:var(--text-sharp)" class="">FAQs</a></div>
+          <div class="miq55g1 miq55g2" role="none" contenteditable="false"><a
+              href="https://shop.ankiremote.com/products/anki-remote" rel="noreferrer" style="color:var(--text-sharp)"
+              class="">Pricing</a></div>
+          <div class="miq55g1 miq55g2" role="none" contenteditable="false"><a href="/institutional-orders"
+              style="color:var(--text-sharp)" class="">For Institutions</a></div>
+          <div class="miq55g1 miq55g4" role="none" contenteditable="false"><a class="navbar-button-menu-4"
+              style="color:var(--text-sharp)" target="_self">Resources</a><svg viewBox="0 0 16 16" height="15"
+              width="15" aria-hidden="true" focusable="false" fill="currentColor" class="miq55g8">
+              <path fill-rule="evenodd"
+                d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z">
+              </path>
+            </svg>
+            <div class="miq55g9">
+              <div class="fti94b2 fti94b1" style="--left:0px">
+                <div class="fti94b4" style="--columns:2" data-navbar-dropdown-item-type="short">
+                  <div class="k5xziq0">
+                    <div class="vdg96m1" contenteditable="false"><a href="/start-here" class="vdg96m5">
+                        <div class="vdg96m2" style="width:64px;height:64px"><img
+                            src="https://api.typedream.com/v0/document/public/997a001b-13f3-4394-8731-4d09a4d9e94d/2p4m2MIEZQ3SoC6uZbfb8enY8z0_Anki_Remote_logo-C_copy.jpg"
+                            alt="Menu icon"></div>
+                        <div style="display:flex;flex-direction:column;justify-content:space-between">
+                          <div class="vdg96m3" style="width:166px"><span class="_1untytp0"><span
+                                style="font-weight:600;--font-size:15px;--mobile-font-size:15px">Quick
+                                Guide</span></span></div>
+                          <div class="vdg96m4" style="color:#B0B5C6"><span class="_1untytp0"><span
+                                style="color:#B0B5C6;font-weight:500;--font-size:13px;--mobile-font-size:13px">Learn
+                                everything you need about Anki Remote</span></span></div>
+                        </div>
+                      </a></div>
+                    <div class="vdg96m1" contenteditable="false"><a href="/anki-tutorial" class="vdg96m5">
+                        <div class="vdg96m2" style="width:64px;height:64px"><img
+                            src="https://api.typedream.com/v0/document/public/997a001b-13f3-4394-8731-4d09a4d9e94d/2p4mWdxoDdhFbPWMTuWHJki3vBg_undraw_teacher_re_sico.svg"
+                            alt="Menu icon"></div>
+                        <div style="display:flex;flex-direction:column;justify-content:space-between">
+                          <div class="vdg96m3" style="width:166px"><span class="_1untytp0"><span
+                                style="font-weight:600;--font-size:15px;--mobile-font-size:15px">Tutorials</span></span>
+                          </div>
+                          <div class="vdg96m4" style="color:#B0B5C6"><span class="_1untytp0"><span
+                                style="color:#B0B5C6;font-weight:500;--font-size:13px;--mobile-font-size:13px">Learn
+                                from our fast and easy anki tutorials</span></span></div>
+                        </div>
+                      </a></div>
+                  </div>
+                  <div class="k5xziq0">
+                    <div class="vdg96m1" contenteditable="false"><a href="/group-discount-offer" class="vdg96m5">
+                        <div class="vdg96m2" style="width:64px;height:64px"><img
+                            src="https://api.typedream.com/v0/document/public/997a001b-13f3-4394-8731-4d09a4d9e94d/2p4mcLEQOdmLCrFre9h77eB4G41_undraw_savings_re_eq4w.svg"
+                            alt="Menu icon"></div>
+                        <div style="display:flex;flex-direction:column;justify-content:space-between">
+                          <div class="vdg96m3" style="width:166px"><span class="_1untytp0"><span
+                                style="font-weight:600;--font-size:15px;--mobile-font-size:15px">Group
+                                Discount</span></span></div>
+                          <div class="vdg96m4" style="color:#B0B5C6"><span class="_1untytp0"><span
+                                style="color:#B0B5C6;font-weight:500;--font-size:13px;--mobile-font-size:13px">Get a
+                                discount if you buy as a group!</span></span></div>
+                        </div>
+                      </a></div>
+                    <div class="vdg96m1" contenteditable="false"><a href="/contact-us" class="vdg96m5">
+                        <div class="vdg96m2" style="width:64px;height:64px"><img
+                            src="https://api.typedream.com/v0/document/public/997a001b-13f3-4394-8731-4d09a4d9e94d/2p4md8KSwjKfAiuxBnm7jo9n8hU_undraw_personal_email_re_4lx7.svg"
+                            alt="Menu icon"></div>
+                        <div style="display:flex;flex-direction:column;justify-content:space-between">
+                          <div class="vdg96m3" style="width:166px"><span class="_1untytp0"><span
+                                style="font-weight:600;--font-size:15px;--mobile-font-size:15px">Contact
+                                Us</span></span></div>
+                          <div class="vdg96m4" style="color:#B0B5C6"><span class="_1untytp0"><span
+                                style="color:#B0B5C6;font-weight:500;--font-size:13px;--mobile-font-size:13px">Have a
+                                question? We are here to help!</span></span></div>
+                        </div>
+                      </a></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="miq55g1 miq55g3" role="none" contenteditable="false"><a
+              href="https://shop.ankiremote.com/products/anki-remote" class="navbar-button-menu-5" target="_self">
+              <div role="none" class="button-container miq55g7"
+                style="background:#23CFA4;color:#ffffff;box-shadow:0 10px 20px -10px var(--shadow-color-green)">Buy Now
+              </div>
+            </a></div>
+        </div>
+        <div class="_1fk5aj59"></div>
+      </nav>
+      <div role="none" class="_1bgwy4x2 _1bgwy4x6 slate-container _1bgwy4x9 _1bgwy4x0"
+        style="--padding:0px 25px 0px 25px;--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px;--min-height:auto;--width:100%;--max-width:100%;--overflow:clip;--border-radius:0px 0px 0px 0px;--box-shadow:none">
+        <div role="none" class="desktop:hidden _1bgwy4x2 slate-container _1bgwy4x9 _1bgwy4x0"
+          style="--padding:0px 25px 0px 25px;--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px;--min-height:68px;--width:100%;--max-width:100%;--overflow:clip;--border-radius:0px 0px 0px 0px;--box-shadow:none;background:rgba(255, 89, 7, 1)">
+          <p class="slate-p _1vo7q450"
+            style="--padding:4px 0px 4px 0px;--padding-root:4px 30px 4px 30px;--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px;--width:700px;--max-width:min(100%, 700px);text-align:center">
+            <span class="_1untytp0"><span
+                style="color:#ffffff;--font-size:20px;--mobile-font-size:16px;--line-height:1.4;--mobile-line-height:21px"><strong>HALLOWEEN
+                  SALE:
+                  20% OFF + FREE SHIPPING</strong></span></span>
+          </p>
+        </div>
+        <div role="none" class="mobile:hidden _1bgwy4x2 slate-container _1bgwy4x9 _1bgwy4x0"
+          style="--padding:0px 25px 0px 25px;--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px;--min-height:64px;--width:100%;--max-width:100%;--overflow:clip;--border-radius:0px 0px 0px 0px;--box-shadow:none;background:rgba(255, 89, 7, 1)">
+          <p class="slate-p _1vo7q450"
+            style="--padding:4px 0px 4px 0px;--padding-root:4px 30px 4px 30px;--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px;--width:700px;--max-width:min(100%, 700px);text-align:center">
+            <span class="_1untytp0"><span
+                style="color:#ffffff;--font-size:20px;--mobile-font-size:16px;--line-height:1.4;--mobile-line-height:21px"><strong>HALLOWEEN
+                  SALE: 20% OFF + FREE SHIPPING</strong></span></span>
+          </p>
+        </div>
+        <div role="none" class="_1bgwy4x2 _1bgwy4x4 slate-container _1bgwy4x9 _1bgwy4x0"
+          style="--padding:10px 25px 10px 25px;--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px;--min-height:auto;--width:1000px;--max-width:min(100%, 1000px);--overflow:clip;--border-radius:0px 0px 0px 0px;--box-shadow:none;background:var(--background)">
+          <div class="slate-img scale-in-grow animated-block-initial _10w3u1b0"
+            style="justify-content:center;--max-width:min(100%, 700px);--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px">
+            <div class="_10w3u1b1"
+              style="--width:629.6279778719386px;--height:354.1657375529661px;--aspect-ratio:629.6279778719386 / 354.1657375529661;overflow:hidden;--border-radius:0px 0px 0px 0px;--box-shadow:none;position:relative">
+              <div contenteditable="false"><img alt="anki remote" loading="lazy" width="630" height="354"
+                  decoding="async" data-nimg="1" class="_10w3u1b2" style="color:transparent"
+                  srcset="https://image.typedream.com/cdn-cgi/image/width=640,format=auto,fit=scale-down,quality=100/https://api.typedream.com/v0/document/public/997a001b-13f3-4394-8731-4d09a4d9e94d/31sCIgjAW8uR674LgbeiUKI7zPM_1.png 1x, https://image.typedream.com/cdn-cgi/image/width=1920,format=auto,fit=scale-down,quality=100/https://api.typedream.com/v0/document/public/997a001b-13f3-4394-8731-4d09a4d9e94d/31sCIgjAW8uR674LgbeiUKI7zPM_1.png 2x"
+                  src="https://image.typedream.com/cdn-cgi/image/width=1920,format=auto,fit=scale-down,quality=100/https://api.typedream.com/v0/document/public/997a001b-13f3-4394-8731-4d09a4d9e94d/31sCIgjAW8uR674LgbeiUKI7zPM_1.png">
+              </div>
+            </div>
+          </div>
+          <p class="slate-p slide-in-up animated-block-initial _1vo7q450"
+            style="--padding:4px 0px 4px 0px;--padding-root:4px 30px 4px 30px;--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px;--width:700px;--max-width:min(100%, 700px);text-align:center">
+            <span class="_1untytp0"><span
+                style="color:var(--text-sharp);font-weight:800;letter-spacing:-2.5px;--font-size:80px;--mobile-font-size:38.400000000000006px;--line-height:90px;--mobile-line-height:43.400000000000006px">The
+                Fastest </span></span><span class="_1untytp0"><span
+                style="color:var(--text-sharp);font-weight:800;letter-spacing:-2.5px;--font-size:80px;--mobile-font-size:38.400000000000006px;--line-height:90px;--mobile-line-height:43.400000000000006px">Way
+                To </span></span><span class="_1untytp0"><span
+                style="color:#9D8EEE;font-weight:800;letter-spacing:-2.5px;--font-size:80px;--mobile-font-size:38.400000000000006px;--line-height:90px;--mobile-line-height:43.400000000000006px"><span
+                  style="background-image:linear-gradient(135deg, #CB5EEE 0%, #4BE1EC 100%);background-clip:text;-webkit-background-clip:text;-webkit-text-fill-color:transparent;-webkit-box-decoration-break:clone;background-repeat:no-repeat;margin-right:-0.2em;padding-right:0.2em">Anki</span></span></span>
+          </p>
+          <div class="slate-spacer r2ud8k0"
+            style="height:15px;width:700px;max-width:min(100%, 700px);--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px">
+          </div>
+          <p class="slate-p slide-in-up animated-block-initial _1vo7q450"
+            style="--padding:4px 0px 4px 0px;--padding-root:4px 30px 4px 30px;--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px;--width:600px;--max-width:min(100%, 700px);text-align:center">
+            <span class="_1untytp0"><span
+                style="color:rgba(84, 84, 84, 1);--font-size:20px;--mobile-font-size:16px;--line-height:1.4;--mobile-line-height:21px">Zero
+                setup. Easy to customize. Zip through your flashcards. </span></span>
+          </p>
+          <div class="slate-spacer r2ud8k0"
+            style="height:14.000003814697266px;width:700px;max-width:min(100%, 700px);--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px">
+          </div>
+          <div class="slate-button scale-in-grow animated-block-initial _1paom1l0"
+            style="--width:700px;--max-width:min(100%, 700px);--horizontal-alignment:center;--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px;--border-radius:999px 999px 999px 999px;--box-shadow:0 10px 20px -10px #6E79D6">
+            <a href="https://shop.ankiremote.com/products/anki-remote" rel="noreferrer"><button
+                class="_1paom1l4 _1paom1l1 _1paom1l2 buy-now" style="background:#23CFA4;color:#ffffff"
+                type="button"><span class="_1untytp0"><strong>Buy Now</strong></span></button></a>
+          </div>
+          <div role="none" class="mobile:hidden _1bgwy4x2 slate-container _1bgwy4x9 _1bgwy4x0"
+            style="--padding:5px 25px 5px 25px;--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px;--min-height:auto;--width:700px;--max-width:min(100%, 700px);--overflow:clip;--border-radius:0px 0px 0px 0px;--box-shadow:none;background:var(--background)">
+            <div class="slate-column _1j76um0"
+              style="width:500px;max-width:min(100%, 700px);--padding:20px 0px 20px 0px;--padding-root:20px 30px 20px 30px;--padding-mobile:5px 0px 5px 0px;--padding-root-mobile:5px 30px 5px 30px;--margin:0px 0px 0px 0px;--gap:30px;--gap-mobile:16px;--gap-mobile-vertical:10px;--border-radius:0px 0px 0px 0px;--box-shadow:none">
+              <div class="_1j76um1">
+                <div class="_1j76umc" style="--min-height:auto;--width:500px;--column-width:500px;--num-children:2">
+                  <div class="slate-column_item _122mapi0"
+                    style="--width:50%;--width-float:0.5;--gap-total-width:calc(var(--gap) * (var(--num-children) - 1));--gap-mobile-total-width:calc(var(--gap-mobile) * (var(--num-children) - 1))">
+                    <div class="slate-img _10w3u1b0"
+                      style="justify-content:center;--max-width:min(100%, 700px);--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px">
+                      <div class="_10w3u1b1"
+                        style="--width:184.9296875px;--height:57.79052734375px;--aspect-ratio:184.9296875 / 57.79052734375;overflow:hidden;--border-radius:0px 0px 0px 0px;--box-shadow:none;position:relative">
+                        <div contenteditable="false"><img alt="anki controller" loading="lazy" width="185" height="58"
+                            decoding="async" data-nimg="1" class="_10w3u1b2" style="color:transparent"
+                            srcset="https://image.typedream.com/cdn-cgi/image/width=256,format=auto,fit=scale-down,quality=100/https://api.typedream.com/v0/document/public/997a001b-13f3-4394-8731-4d09a4d9e94d/2T2jS1C4HPe1M8kjmUr0SvxFJAb_Untitled_1920_800_px_1920_600_px_.png 1x, https://image.typedream.com/cdn-cgi/image/width=384,format=auto,fit=scale-down,quality=100/https://api.typedream.com/v0/document/public/997a001b-13f3-4394-8731-4d09a4d9e94d/2T2jS1C4HPe1M8kjmUr0SvxFJAb_Untitled_1920_800_px_1920_600_px_.png 2x"
+                            src="https://image.typedream.com/cdn-cgi/image/width=384,format=auto,fit=scale-down,quality=100/https://api.typedream.com/v0/document/public/997a001b-13f3-4394-8731-4d09a4d9e94d/2T2jS1C4HPe1M8kjmUr0SvxFJAb_Untitled_1920_800_px_1920_600_px_.png">
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="slate-column_item _122mapi0"
+                    style="--width:50%;--width-float:0.5;--gap-total-width:calc(var(--gap) * (var(--num-children) - 1));--gap-mobile-total-width:calc(var(--gap-mobile) * (var(--num-children) - 1))">
+                    <p class="slate-p _1vo7q450"
+                      style="--padding:4px 0px 4px 0px;--padding-root:4px 30px 4px 30px;--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px;--width:700px;--max-width:min(100%, 700px);text-align:left">
+                      <span class="_1untytp0"><span style="color:var(--text-light)">Loved by 20,000+ students
+                          from 49 states</span></span>
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div role="none" class="desktop:hidden _1bgwy4x2 slate-container _1bgwy4x9 _1bgwy4x0"
+            style="--padding:5px 25px 5px 25px;--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px;--min-height:auto;--width:900px;--max-width:min(100%, 900px);--overflow:clip;--border-radius:0px 0px 0px 0px;--box-shadow:none;background:var(--background)">
+            <div class="slate-img _10w3u1b0"
+              style="justify-content:center;--max-width:min(100%, 700px);--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px">
+              <div class="_10w3u1b1"
+                style="--width:270.9296875px;--height:84.66552734375px;--aspect-ratio:270.9296875 / 84.66552734375;overflow:hidden;--border-radius:0px 0px 0px 0px;--box-shadow:none;position:relative">
+                <div contenteditable="false"><img alt="anki controller" loading="lazy" width="271" height="85"
+                    decoding="async" data-nimg="1" class="_10w3u1b2" style="color:transparent"
+                    srcset="https://image.typedream.com/cdn-cgi/image/width=384,format=auto,fit=scale-down,quality=100/https://api.typedream.com/v0/document/public/997a001b-13f3-4394-8731-4d09a4d9e94d/2T2jS1C4HPe1M8kjmUr0SvxFJAb_Untitled_1920_800_px_1920_600_px_.png 1x, https://image.typedream.com/cdn-cgi/image/width=640,format=auto,fit=scale-down,quality=100/https://api.typedream.com/v0/document/public/997a001b-13f3-4394-8731-4d09a4d9e94d/2T2jS1C4HPe1M8kjmUr0SvxFJAb_Untitled_1920_800_px_1920_600_px_.png 2x"
+                    src="https://image.typedream.com/cdn-cgi/image/width=640,format=auto,fit=scale-down,quality=100/https://api.typedream.com/v0/document/public/997a001b-13f3-4394-8731-4d09a4d9e94d/2T2jS1C4HPe1M8kjmUr0SvxFJAb_Untitled_1920_800_px_1920_600_px_.png">
+                </div>
+              </div>
+            </div>
+            <div role="none" class="_1bgwy4x2 slate-container _1bgwy4x9 _1bgwy4x0"
+              style="--padding:5px 25px 5px 25px;--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px;--min-height:auto;--width:800px;--max-width:min(100%, 800px);--overflow:clip;--border-radius:0px 0px 0px 0px;--box-shadow:none;background:var(--background)">
+              <p class="slate-p desktop:hidden _1vo7q450"
+                style="--padding:4px 0px 4px 0px;--padding-root:4px 30px 4px 30px;--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px;--width:800px;--max-width:min(100%, 800px);text-align:center">
+                <span class="_1untytp0"><span style="color:var(--text-light)">Loved by 20,000+ students from 49
+                    states</span></span>
+              </p>
+            </div>
+          </div>
+          <div class="slate-spacer r2ud8k0"
+            style="height:10px;width:700px;max-width:min(100%, 700px);--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px">
+          </div>
+        </div>
+      </div>
+      <div role="none" class="_1bgwy4x2 slate-container _1bgwy4x9 _1bgwy4x0"
+        style="--padding:20px 25px 20px 25px;--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px;--min-height:auto;--width:100%;--max-width:100%;--overflow:clip;--border-radius:0px 0px 0px 0px;--box-shadow:none;background:#131415">
+        <div contenteditable="false" class="_1bgwy4xb"><img alt="background" fetchpriority="high" decoding="async"
+            data-nimg="fill" class=""
+            style="position:absolute;height:100%;width:100%;left:0;top:0;right:0;bottom:0;object-fit:cover;object-position:center;color:transparent"
+            sizes="100vw"
+            srcset="https://image.typedream.com/cdn-cgi/image/width=640,format=auto,fit=scale-down,quality=100/https://api.typedream.com/v0/document/public/2FvXmArQqIq17Q21f3UNxGuZWDj_Dot_background.png?bucket=document 640w, https://image.typedream.com/cdn-cgi/image/width=750,format=auto,fit=scale-down,quality=100/https://api.typedream.com/v0/document/public/2FvXmArQqIq17Q21f3UNxGuZWDj_Dot_background.png?bucket=document 750w, https://image.typedream.com/cdn-cgi/image/width=828,format=auto,fit=scale-down,quality=100/https://api.typedream.com/v0/document/public/2FvXmArQqIq17Q21f3UNxGuZWDj_Dot_background.png?bucket=document 828w, https://image.typedream.com/cdn-cgi/image/width=1080,format=auto,fit=scale-down,quality=100/https://api.typedream.com/v0/document/public/2FvXmArQqIq17Q21f3UNxGuZWDj_Dot_background.png?bucket=document 1080w, https://image.typedream.com/cdn-cgi/image/width=1200,format=auto,fit=scale-down,quality=100/https://api.typedream.com/v0/document/public/2FvXmArQqIq17Q21f3UNxGuZWDj_Dot_background.png?bucket=document 1200w, https://image.typedream.com/cdn-cgi/image/width=1920,format=auto,fit=scale-down,quality=100/https://api.typedream.com/v0/document/public/2FvXmArQqIq17Q21f3UNxGuZWDj_Dot_background.png?bucket=document 1920w, https://image.typedream.com/cdn-cgi/image/width=2048,format=auto,fit=scale-down,quality=100/https://api.typedream.com/v0/document/public/2FvXmArQqIq17Q21f3UNxGuZWDj_Dot_background.png?bucket=document 2048w, https://image.typedream.com/cdn-cgi/image/width=3840,format=auto,fit=scale-down,quality=100/https://api.typedream.com/v0/document/public/2FvXmArQqIq17Q21f3UNxGuZWDj_Dot_background.png?bucket=document 3840w"
+            src="https://image.typedream.com/cdn-cgi/image/width=3840,format=auto,fit=scale-down,quality=100/https://api.typedream.com/v0/document/public/2FvXmArQqIq17Q21f3UNxGuZWDj_Dot_background.png?bucket=document">
+        </div>
+        <h2 class="slate-h2 fade-in animated-block-initial ohgk4r0 ohgk4r2"
+          style="--padding:8px 0px 8px 0px;--padding-root:8px 30px 8px 30px;--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px;--width:500px;--max-width:min(100%, 700px);text-align:center">
+          <span class="_1untytp0"><span style="color:#ffffff">Trusted</span></span><span class="_1untytp0"> </span><span
+            class="_1untytp0"><span style="color:#ffffff">by Students From </span></span><span class="_1untytp0"><span
+              style="color:#9D8EEE"><span
+                style="background-image:linear-gradient(135deg, #CB5EEE 0%, #4BE1EC 100%);background-clip:text;-webkit-background-clip:text;-webkit-text-fill-color:transparent;-webkit-box-decoration-break:clone;background-repeat:no-repeat;margin-right:-0.2em;padding-right:0.2em">158
+                Universities</span></span></span>
+        </h2>
+        <div class="slate-column _1j76um0"
+          style="width:600px;max-width:min(100%, 700px);--padding:15px 0px 20px 0px;--padding-root:15px 0px 20px 0px;--padding-mobile:15px 0px 20px 0px;--padding-root-mobile:15px 0px 20px 0px;--margin:0px 0px 0px 0px;--gap:30px;--gap-mobile:30px;--gap-mobile-vertical:30px;--border-radius:0px 0px 0px 0px;--box-shadow:none">
+          <div class="_1j76umb">
+            <div class="_1j76umc _1j76um4"
+              style="--min-height:auto;--width:600px;--column-width:600px;--num-children:3">
+              <div class="slate-column_item _122mapi0"
+                style="--width:33.106%;--width-float:0.33106;--gap-total-width:calc(var(--gap) * (var(--num-children) - 1));--gap-mobile-total-width:calc(var(--gap-mobile) * (var(--num-children) - 1))">
+                <div class="slate-img fade-in animated-block-initial _10w3u1b0"
+                  style="justify-content:center;--max-width:min(100%, 700px);--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px">
+                  <div class="_10w3u1b1"
+                    style="--width:185px;--height:76.8370607028754px;--aspect-ratio:185 / 76.8370607028754;overflow:hidden;--border-radius:0px 0px 0px 0px;--box-shadow:none;position:relative">
+                    <div contenteditable="false"><img alt="" loading="lazy" width="185" height="77" decoding="async"
+                        data-nimg="1" class="_10w3u1b2" style="color:transparent"
+                        srcset="https://image.typedream.com/cdn-cgi/image/width=256,format=auto,fit=scale-down,quality=100/https://api.typedream.com/v0/document/public/997a001b-13f3-4394-8731-4d09a4d9e94d/2QJiHZkRKUIZvKsalbWinDR1Bhc_university_logo__small__horizontal_black_.png 1x, https://image.typedream.com/cdn-cgi/image/width=384,format=auto,fit=scale-down,quality=100/https://api.typedream.com/v0/document/public/997a001b-13f3-4394-8731-4d09a4d9e94d/2QJiHZkRKUIZvKsalbWinDR1Bhc_university_logo__small__horizontal_black_.png 2x"
+                        src="https://image.typedream.com/cdn-cgi/image/width=384,format=auto,fit=scale-down,quality=100/https://api.typedream.com/v0/document/public/997a001b-13f3-4394-8731-4d09a4d9e94d/2QJiHZkRKUIZvKsalbWinDR1Bhc_university_logo__small__horizontal_black_.png">
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="slate-column_item _122mapi0"
+                style="--width:31.741999999999997%;--width-float:0.31742;--gap-total-width:calc(var(--gap) * (var(--num-children) - 1));--gap-mobile-total-width:calc(var(--gap-mobile) * (var(--num-children) - 1))">
+                <div class="slate-img fade-in animated-block-initial _10w3u1b0"
+                  style="justify-content:center;--max-width:min(100%, 700px);--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px">
+                  <div class="_10w3u1b1"
+                    style="--width:157.96875px;--height:45.0546875px;--aspect-ratio:157.96875 / 45.0546875;overflow:hidden;--border-radius:0px 0px 0px 0px;--box-shadow:none;position:relative">
+                    <div contenteditable="false"><img alt="" loading="lazy" width="158" height="45" decoding="async"
+                        data-nimg="1" class="_10w3u1b2" style="color:transparent"
+                        srcset="https://image.typedream.com/cdn-cgi/image/width=256,format=auto,fit=scale-down,quality=100/https://api.typedream.com/v0/document/public/997a001b-13f3-4394-8731-4d09a4d9e94d/2QJiRvUUArrro6FhMs9nqgDxHZA_greyscalelogoexample.png 1x, https://image.typedream.com/cdn-cgi/image/width=384,format=auto,fit=scale-down,quality=100/https://api.typedream.com/v0/document/public/997a001b-13f3-4394-8731-4d09a4d9e94d/2QJiRvUUArrro6FhMs9nqgDxHZA_greyscalelogoexample.png 2x"
+                        src="https://image.typedream.com/cdn-cgi/image/width=384,format=auto,fit=scale-down,quality=100/https://api.typedream.com/v0/document/public/997a001b-13f3-4394-8731-4d09a4d9e94d/2QJiRvUUArrro6FhMs9nqgDxHZA_greyscalelogoexample.png">
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="slate-column_item _122mapi0"
+                style="--width:35.152%;--width-float:0.35152;--gap-total-width:calc(var(--gap) * (var(--num-children) - 1));--gap-mobile-total-width:calc(var(--gap-mobile) * (var(--num-children) - 1))">
+                <div class="slate-img fade-in animated-block-initial _10w3u1b0"
+                  style="justify-content:center;--max-width:min(100%, 700px);--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px">
+                  <div class="_10w3u1b1"
+                    style="--width:123px;--height:103.43181818181819px;--aspect-ratio:123 / 103.43181818181819;overflow:hidden;--border-radius:0px 0px 0px 0px;--box-shadow:none;position:relative">
+                    <div contenteditable="false"><img alt="" loading="lazy" width="123" height="103" decoding="async"
+                        data-nimg="1" class="_10w3u1b2" style="color:transparent"
+                        srcset="https://image.typedream.com/cdn-cgi/image/width=128,format=auto,fit=scale-down,quality=100/https://api.typedream.com/v0/document/public/997a001b-13f3-4394-8731-4d09a4d9e94d/2QJj2UOU6u4edXnEesT2EXjE88D_Z0yeVyWORYSheCf6pkkkmedschoolshieldrev600.png 1x, https://image.typedream.com/cdn-cgi/image/width=256,format=auto,fit=scale-down,quality=100/https://api.typedream.com/v0/document/public/997a001b-13f3-4394-8731-4d09a4d9e94d/2QJj2UOU6u4edXnEesT2EXjE88D_Z0yeVyWORYSheCf6pkkkmedschoolshieldrev600.png 2x"
+                        src="https://image.typedream.com/cdn-cgi/image/width=256,format=auto,fit=scale-down,quality=100/https://api.typedream.com/v0/document/public/997a001b-13f3-4394-8731-4d09a4d9e94d/2QJj2UOU6u4edXnEesT2EXjE88D_Z0yeVyWORYSheCf6pkkkmedschoolshieldrev600.png">
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="slate-column _1j76um0"
+          style="width:600px;max-width:min(100%, 700px);--padding:20px 0px 20px 0px;--padding-root:20px 30px 20px 30px;--padding-mobile:5px 0px 5px 0px;--padding-root-mobile:5px 30px 5px 30px;--margin:0px 0px 0px 0px;--gap:30px;--gap-mobile:16px;--gap-mobile-vertical:10px;--border-radius:0px 0px 0px 0px;--box-shadow:none">
+          <div class="_1j76umb">
+            <div class="_1j76umc _1j76um4"
+              style="--min-height:auto;--width:600px;--column-width:600px;--num-children:3">
+              <div class="slate-column_item _122mapi0"
+                style="--width:33.106%;--width-float:0.33106;--gap-total-width:calc(var(--gap) * (var(--num-children) - 1));--gap-mobile-total-width:calc(var(--gap-mobile) * (var(--num-children) - 1))">
+                <div class="slate-img fade-in animated-block-initial _10w3u1b0"
+                  style="justify-content:center;--max-width:min(100%, 700px);--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px">
+                  <div class="_10w3u1b1"
+                    style="--width:123px;--height:33.2484375px;--aspect-ratio:123 / 33.2484375;overflow:hidden;--border-radius:0px 0px 0px 0px;--box-shadow:none;position:relative">
+                    <div contenteditable="false"><img alt="" loading="lazy" width="123" height="33" decoding="async"
+                        data-nimg="1" class="_10w3u1b2" style="color:transparent"
+                        srcset="https://image.typedream.com/cdn-cgi/image/width=128,format=auto,fit=scale-down,quality=100/https://api.typedream.com/v0/document/public/997a001b-13f3-4394-8731-4d09a4d9e94d/2QJk3Tx7CyrpGb3uVgWeH0jm1P8_2560px-Keck_School_of_Medicine_logo_svg.png 1x, https://image.typedream.com/cdn-cgi/image/width=256,format=auto,fit=scale-down,quality=100/https://api.typedream.com/v0/document/public/997a001b-13f3-4394-8731-4d09a4d9e94d/2QJk3Tx7CyrpGb3uVgWeH0jm1P8_2560px-Keck_School_of_Medicine_logo_svg.png 2x"
+                        src="https://image.typedream.com/cdn-cgi/image/width=256,format=auto,fit=scale-down,quality=100/https://api.typedream.com/v0/document/public/997a001b-13f3-4394-8731-4d09a4d9e94d/2QJk3Tx7CyrpGb3uVgWeH0jm1P8_2560px-Keck_School_of_Medicine_logo_svg.png">
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="slate-column_item _122mapi0"
+                style="--width:31.741999999999997%;--width-float:0.31742;--gap-total-width:calc(var(--gap) * (var(--num-children) - 1));--gap-mobile-total-width:calc(var(--gap-mobile) * (var(--num-children) - 1))">
+                <div class="slate-img fade-in animated-block-initial _10w3u1b0"
+                  style="justify-content:center;--max-width:min(100%, 700px);--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px">
+                  <div class="_10w3u1b1"
+                    style="--width:170px;--height:23.97265625px;--aspect-ratio:170 / 23.97265625;overflow:hidden;--border-radius:0px 0px 0px 0px;--box-shadow:none;position:relative">
+                    <div contenteditable="false"><img alt="" loading="lazy" width="170" height="24" decoding="async"
+                        data-nimg="1" class="_10w3u1b2" style="color:transparent"
+                        srcset="https://image.typedream.com/cdn-cgi/image/width=256,format=auto,fit=scale-down,quality=100/https://api.typedream.com/v0/document/public/997a001b-13f3-4394-8731-4d09a4d9e94d/2QJjS9XR7OxUV6TA8Knmt20Aj8I_Northwestern_Medicine_Feinberg_School_of_Medicine_logo_svg.png 1x, https://image.typedream.com/cdn-cgi/image/width=384,format=auto,fit=scale-down,quality=100/https://api.typedream.com/v0/document/public/997a001b-13f3-4394-8731-4d09a4d9e94d/2QJjS9XR7OxUV6TA8Knmt20Aj8I_Northwestern_Medicine_Feinberg_School_of_Medicine_logo_svg.png 2x"
+                        src="https://image.typedream.com/cdn-cgi/image/width=384,format=auto,fit=scale-down,quality=100/https://api.typedream.com/v0/document/public/997a001b-13f3-4394-8731-4d09a4d9e94d/2QJjS9XR7OxUV6TA8Knmt20Aj8I_Northwestern_Medicine_Feinberg_School_of_Medicine_logo_svg.png">
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="slate-column_item _122mapi0"
+                style="--width:35.152%;--width-float:0.35152;--gap-total-width:calc(var(--gap) * (var(--num-children) - 1));--gap-mobile-total-width:calc(var(--gap-mobile) * (var(--num-children) - 1))">
+                <div class="slate-img fade-in animated-block-initial _10w3u1b0"
+                  style="justify-content:center;--max-width:min(100%, 700px);--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px">
+                  <div class="_10w3u1b1"
+                    style="--width:147px;--height:50.71832579185526px;--aspect-ratio:147 / 50.71832579185526;overflow:hidden;--border-radius:0px 0px 0px 0px;--box-shadow:none;position:relative">
+                    <div contenteditable="false"><img alt="" loading="lazy" width="147" height="51" decoding="async"
+                        data-nimg="1" class="_10w3u1b2" style="color:transparent"
+                        srcset="https://image.typedream.com/cdn-cgi/image/width=256,format=auto,fit=scale-down,quality=100/https://api.typedream.com/v0/document/public/997a001b-13f3-4394-8731-4d09a4d9e94d/2QJjLOU3yn5xSnsUfgx9uBpZxMT_logo-blue-black-large-v2.png 1x, https://image.typedream.com/cdn-cgi/image/width=384,format=auto,fit=scale-down,quality=100/https://api.typedream.com/v0/document/public/997a001b-13f3-4394-8731-4d09a4d9e94d/2QJjLOU3yn5xSnsUfgx9uBpZxMT_logo-blue-black-large-v2.png 2x"
+                        src="https://image.typedream.com/cdn-cgi/image/width=384,format=auto,fit=scale-down,quality=100/https://api.typedream.com/v0/document/public/997a001b-13f3-4394-8731-4d09a4d9e94d/2QJjLOU3yn5xSnsUfgx9uBpZxMT_logo-blue-black-large-v2.png">
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="slate-spacer r2ud8k0"
+          style="height:13.734375px;width:700px;max-width:min(100%, 700px);--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px">
+        </div>
+        <div class="slate-column _1j76um0"
+          style="width:1000px;max-width:min(100%, 1000px);--padding:20px 0px 20px 0px;--padding-root:20px 30px 20px 30px;--padding-mobile:5px 0px 5px 0px;--padding-root-mobile:5px 30px 5px 30px;--margin:0px 0px 0px 0px;--gap:30px;--gap-mobile:16px;--gap-mobile-vertical:10px;--border-radius:0px 0px 0px 0px;--box-shadow:none">
+          <div class="_1j76um1">
+            <div class="_1j76umc _1j76um6"
+              style="--min-height:auto;--width:1000px;--column-width:1000px;--num-children:3">
+              <div class="slate-column_item _122mapi0"
+                style="--width:34.332812499999996%;--width-float:0.343328125;--gap-total-width:calc(var(--gap) * (var(--num-children) - 1));--gap-mobile-total-width:calc(var(--gap-mobile) * (var(--num-children) - 1))">
+                <div role="none"
+                  class="_1bgwy4x2 card slate-container slide-in-up animated-block-initial _1bgwy4x9 _1bgwy4x0"
+                  style="--padding:20px 25px 20px 25px;--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px;--min-height:auto;--width:700px;--max-width:min(100%, 700px);--overflow:clip;--border-radius:10px 10px 10px 10px;--box-shadow:0px 4px 6px -2px #10182808, 0px 12px 16px -4px #10182814;background:#ffffff">
+                  <div class="slate-media_embed _4436c592 _1h3aayo0"
+                    style="width:263px;max-width:min(100%, 700px);min-height:523.875px;--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px">
+                    <div contenteditable="false"><iframe width="1157" height="746"
+                        src="https://www.youtube.com/embed/StvNfjTYv_U"
+                        title="Anki Remote vs 8BitDo Zero 2: Which one is better?" frameborder="0"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                        allowfullscreen=""></iframe></div>
+                  </div>
+                </div>
+              </div>
+              <div class="slate-column_item _122mapi0"
+                style="--width:34.332812499999996%;--width-float:0.343328125;--gap-total-width:calc(var(--gap) * (var(--num-children) - 1));--gap-mobile-total-width:calc(var(--gap-mobile) * (var(--num-children) - 1))">
+                <div role="none"
+                  class="_1bgwy4x2 card slate-container slide-in-up animated-block-initial _1bgwy4x9 _1bgwy4x0"
+                  style="--padding:20px 25px 20px 25px;--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px;--min-height:auto;--width:700px;--max-width:min(100%, 700px);--overflow:clip;--border-radius:10px 10px 10px 10px;--box-shadow:0px 4px 6px -2px #10182808, 0px 12px 16px -4px #10182814;background:#ffffff">
+                  <div class="slate-media_embed _9bf28878 _1h3aayo0"
+                    style="width:263px;max-width:min(100%, 700px);min-height:524.0234375px;--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px">
+                    <div contenteditable="false"><iframe width="1239" height="752"
+                        src="https://www.youtube.com/embed/rkYFgKU1cD0" title="Why I use an Anki Remote" frameborder="0"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                        allowfullscreen=""></iframe></div>
+                  </div>
+                </div>
+              </div>
+              <div class="slate-column_item _122mapi0"
+                style="--width:34.43162672924901%;--width-float:0.3443162672924901;--gap-total-width:calc(var(--gap) * (var(--num-children) - 1));--gap-mobile-total-width:calc(var(--gap-mobile) * (var(--num-children) - 1))">
+                <div role="none"
+                  class="_1bgwy4x2 card slate-container slide-in-up animated-block-initial _1bgwy4x9 _1bgwy4x0"
+                  style="--padding:20px 25px 20px 25px;--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px;--min-height:auto;--width:700px;--max-width:min(100%, 700px);--overflow:clip;--border-radius:10px 10px 10px 10px;--box-shadow:0px 4px 6px -2px #10182808, 0px 12px 16px -4px #10182814;background:#ffffff">
+                  <div class="slate-media_embed _1h3aayo0"
+                    style="width:263px;max-width:min(100%, 700px);min-height:521.953125px;--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px">
+                    <iframe title="embed" src="https://www.youtube.com/embed/MokZ5Gw6RF8" loading="lazy"></iframe>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="slate-spacer r2ud8k0"
+          style="height:20px;width:700px;max-width:min(100%, 700px);--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px">
+        </div>
+      </div>
+      <div role="none" class="_1bgwy4x2 slate-container _1bgwy4x9 _1bgwy4x0"
+        style="--padding:20px 25px 20px 25px;--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px;--min-height:auto;--width:1000px;--max-width:min(100%, 1000px);--overflow:clip;--border-radius:0px 0px 0px 0px;--box-shadow:none;background:var(--background)">
+        <h2 class="slate-h2 fade-in animated-block-initial ohgk4r0 ohgk4r2"
+          style="--padding:8px 0px 8px 0px;--padding-root:8px 30px 8px 30px;--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px;--width:500px;--max-width:min(100%, 700px);text-align:center">
+          <span class="_1untytp0"></span><span class="_1untytp0"><span style="color:var(--text-sharp)">What's New
+              with</span></span><span class="_1untytp0"><span style="color:#ffffff">
+            </span></span><span class="_1untytp0"><span style="color:#9D8EEE"><span
+                style="background-image:linear-gradient(135deg, #CB5EEE 0%, #4BE1EC 100%);background-clip:text;-webkit-background-clip:text;-webkit-text-fill-color:transparent;-webkit-box-decoration-break:clone;background-repeat:no-repeat;margin-right:-0.2em;padding-right:0.2em">Anki
+                Remote 2.0</span></span></span>
+        </h2>
+        <div class="slate-column _1j76um0"
+          style="width:1000px;max-width:min(100%, 1000px);--padding:20px 0px 20px 0px;--padding-root:20px 30px 20px 30px;--padding-mobile:5px 0px 5px 0px;--padding-root-mobile:5px 30px 5px 30px;--margin:0px 0px 0px 0px;--gap:30px;--gap-mobile:16px;--gap-mobile-vertical:10px;--border-radius:0px 0px 0px 0px;--box-shadow:none">
+          <div class="_1j76um1">
+            <div class="_1j76umc _1j76um6"
+              style="--min-height:auto;--width:1000px;--column-width:1000px;--num-children:3">
+              <div class="slate-column_item _122mapi0"
+                style="--width:34.332812499999996%;--width-float:0.343328125;--gap-total-width:calc(var(--gap) * (var(--num-children) - 1));--gap-mobile-total-width:calc(var(--gap-mobile) * (var(--num-children) - 1))">
+                <div role="none"
+                  class="_1bgwy4x2 card slate-container scale-in-grow animated-block-initial _1bgwy4x9 _1bgwy4x0"
+                  style="--padding:20px 25px 20px 25px;--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px;--min-height:auto;--width:700px;--max-width:min(100%, 700px);--overflow:clip;--border-radius:10px 10px 10px 10px;--box-shadow:0px 4px 6px -2px #10182808, 0px 12px 16px -4px #10182814">
+                  <h3 class="slate-h3 ohgk4r0 ohgk4r3"
+                    style="--padding:8px 0px 8px 0px;--padding-root:8px 30px 8px 30px;--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px;--width:700px;--max-width:min(100%, 700px);text-align:center">
+                    <span class="_1untytp0"><span style="color:var(--text-sharp)">Zero Setup</span></span>
+                  </h3>
+                  <div class="slate-divider c7sewk0"
+                    style="--width:700px;--max-width:min(100%, 700px);--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px">
+                    <hr contenteditable="false" class="c7sewk1">
+                  </div>
+                  <p class="slate-p _1vo7q450"
+                    style="--padding:4px 0px 4px 0px;--padding-root:4px 30px 4px 30px;--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px;--width:700px;--max-width:min(100%, 700px);text-align:center">
+                    <span class="_1untytp0"><span style="color:var(--text-sharp)">Just turn it on, connect to Bluetooth,
+                        and start to Anki!</span></span>
+                  </p>
+                </div>
+              </div>
+              <div class="slate-column_item _122mapi0"
+                style="--width:34.332812499999996%;--width-float:0.343328125;--gap-total-width:calc(var(--gap) * (var(--num-children) - 1));--gap-mobile-total-width:calc(var(--gap-mobile) * (var(--num-children) - 1))">
+                <div role="none"
+                  class="_1bgwy4x2 card slate-container scale-in-grow animated-block-initial _1bgwy4x9 _1bgwy4x0"
+                  style="--padding:20px 25px 20px 25px;--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px;--min-height:auto;--width:700px;--max-width:min(100%, 700px);--overflow:clip;--border-radius:10px 10px 10px 10px;--box-shadow:0px 4px 6px -2px #10182808, 0px 12px 16px -4px #10182814">
+                  <h3 class="slate-h3 ohgk4r0 ohgk4r3"
+                    style="--padding:8px 0px 8px 0px;--padding-root:8px 30px 8px 30px;--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px;--width:700px;--max-width:min(100%, 700px);text-align:center">
+                    <span class="_1untytp0"><span style="color:var(--text-sharp)">Easy To Customize</span></span>
+                  </h3>
+                  <div class="slate-divider c7sewk0"
+                    style="--width:700px;--max-width:min(100%, 700px);--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px">
+                    <hr contenteditable="false" class="c7sewk1">
+                  </div>
+                  <p class="slate-p _1vo7q450"
+                    style="--padding:4px 0px 4px 0px;--padding-root:4px 30px 4px 30px;--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px;--width:700px;--max-width:min(100%, 700px);text-align:center">
+                    <span class="_1untytp0"><span style="color:var(--text-sharp)">Use our Anki Add-on to just pick and
+                        choose the features you want!</span></span>
+                  </p>
+                </div>
+              </div>
+              <div class="slate-column_item _122mapi0"
+                style="--width:34.332812499999996%;--width-float:0.343328125;--gap-total-width:calc(var(--gap) * (var(--num-children) - 1));--gap-mobile-total-width:calc(var(--gap-mobile) * (var(--num-children) - 1))">
+                <div role="none"
+                  class="_1bgwy4x2 card slate-container scale-in-grow animated-block-initial _1bgwy4x9 _1bgwy4x0"
+                  style="--padding:20px 25px 20px 25px;--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px;--min-height:auto;--width:700px;--max-width:min(100%, 700px);--overflow:clip;--border-radius:10px 10px 10px 10px;--box-shadow:0px 4px 6px -2px #10182808, 0px 12px 16px -4px #10182814">
+                  <h3 class="slate-h3 ohgk4r0 ohgk4r3"
+                    style="--padding:8px 0px 8px 0px;--padding-root:8px 30px 8px 30px;--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px;--width:700px;--max-width:min(100%, 700px);text-align:center">
+                    <span class="_1untytp0"><span style="color:var(--text-sharp)">Increased Privacy</span></span>
+                  </h3>
+                  <div class="slate-divider c7sewk0"
+                    style="--width:700px;--max-width:min(100%, 700px);--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px">
+                    <hr contenteditable="false" class="c7sewk1">
+                  </div>
+                  <p class="slate-p _1vo7q450"
+                    style="--padding:4px 0px 4px 0px;--padding-root:4px 30px 4px 30px;--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px;--width:700px;--max-width:min(100%, 700px);text-align:center">
+                    <span class="_1untytp0"><span style="color:var(--text-sharp)">We removed all 3rd party software so
+                        your privacy is protected.</span></span>
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="slate-button _1paom1l0"
+          style="--width:500px;--max-width:min(100%, 700px);--horizontal-alignment:center;--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px;--border-radius:999px 999px 999px 999px;--box-shadow:0 10px 20px -10px #6E79D6">
+          <a href="https://shop.ankiremote.com/products/anki-remote" rel="noreferrer" target="_blank"><button
+              class="_1paom1l4 _1paom1l1 _1paom1l2" style="background:#23CFA4;color:#ffffff" type="button"><span
+                class="_1untytp0"><strong>Buy Now</strong></span></button></a>
+        </div>
+      </div>
+      <div role="none" class="_1bgwy4x2 slate-container _1bgwy4x9 _1bgwy4x0"
+        style="--padding:20px 25px 20px 25px;--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px;--min-height:auto;--width:100%;--max-width:100%;--overflow:clip;--border-radius:0px 0px 0px 0px;--box-shadow:none;background:#000000">
+        <h1 class="slate-h1 slide-in-up animated-block-initial ohgk4r0 ohgk4r1"
+          style="--padding:8px 0px 8px 0px;--padding-root:8px 30px 8px 30px;--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px;--width:700px;--max-width:min(100%, 700px);text-align:center">
+          <span class="_1untytp0"><span style="color:#ffffff">Trusted by </span></span><span class="_1untytp0"><span
+              style="color:#9D8EEE"><span
+                style="background-image:linear-gradient(135deg, #CB5EEE 0%, #4BE1EC 100%);background-clip:text;-webkit-background-clip:text;-webkit-text-fill-color:transparent;-webkit-box-decoration-break:clone;background-repeat:no-repeat;margin-right:-0.2em;padding-right:0.2em">Med
+                Students</span></span></span>
+        </h1>
+        <div class="slate-column _1j76um0"
+          style="width:1000px;max-width:min(100%, 1000px);--padding:20px 0px 20px 0px;--padding-root:20px 30px 20px 30px;--padding-mobile:5px 0px 5px 0px;--padding-root-mobile:5px 30px 5px 30px;--margin:0px 0px 0px 0px;--gap:30px;--gap-mobile:16px;--gap-mobile-vertical:10px;--border-radius:0px 0px 0px 0px;--box-shadow:none">
+          <div class="_1j76um1">
+            <div class="_1j76umc" style="--min-height:auto;--width:1000px;--column-width:1000px;--num-children:3">
+              <div class="slate-column_item _122mapi0"
+                style="--width:33.333%;--width-float:0.33333;--gap-total-width:calc(var(--gap) * (var(--num-children) - 1));--gap-mobile-total-width:calc(var(--gap-mobile) * (var(--num-children) - 1))">
+                <div role="none"
+                  class="_1bgwy4x2 card slate-container scale-in-grow animated-block-initial _1bgwy4x9 _1bgwy4x0"
+                  style="--padding:20px 25px 20px 25px;--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px;--min-height:auto;--width:700px;--max-width:min(100%, 700px);--overflow:clip;--border-radius:10px 10px 10px 10px;--box-shadow:0px 4px 6px -2px #10182808, 0px 12px 16px -4px #10182814;background:rgba(35, 35, 35, 1)">
+                  <p class="slate-p _1vo7q450"
+                    style="--padding:4px 0px 4px 0px;--padding-root:4px 30px 4px 30px;--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px;--width:700px;--max-width:min(100%, 700px)">
+                    <span class="_1untytp0"><span style="background:#F7CC5C;color:#000000"><strong>Since using the
+                          remote, I'm getting through cards much faster than I was
+                          before</strong></span></span><span class="_1untytp0"><span style="color:#ffffff">. I'm
+                        currently using the default configuration, which is absolutely perfect for my needs!
+                      </span></span>
+                  </p>
+                  <div class="slate-divider c7sewk0"
+                    style="--width:700px;--max-width:min(100%, 700px);--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px">
+                    <hr contenteditable="false" class="c7sewk1">
+                  </div>
+                  <p class="slate-p _1vo7q450"
+                    style="--padding:4px 0px 4px 0px;--padding-root:4px 30px 4px 30px;--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px;--width:700px;--max-width:min(100%, 700px)">
+                    <span class="_1untytp0"><span
+                        style="color:#ffffff;--font-size:16px;--mobile-font-size:16px"><strong>Danielle Moorer
+                        </strong></span></span><span class="_1untytp0">⭐️⭐️⭐️⭐️⭐️</span><span class="_1untytp0"><span
+                        style="color:#ffffff;--font-size:16px;--mobile-font-size:16px"><strong> </strong></span></span>
+                  </p>
+                  <p class="slate-p _1vo7q450"
+                    style="--padding:4px 0px 4px 0px;--padding-root:4px 30px 4px 30px;--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px;--width:700px;--max-width:min(100%, 700px)">
+                    <span class="_1untytp0"><span style="color:#ffffff;--font-size:13px;--mobile-font-size:13px">Med
+                        Student</span></span>
+                  </p>
+                </div>
+              </div>
+              <div class="slate-column_item _122mapi0"
+                style="--width:33.333%;--width-float:0.33333;--gap-total-width:calc(var(--gap) * (var(--num-children) - 1));--gap-mobile-total-width:calc(var(--gap-mobile) * (var(--num-children) - 1))">
+                <div role="none"
+                  class="_1bgwy4x2 card slate-container scale-in-grow animated-block-initial _1bgwy4x9 _1bgwy4x0"
+                  style="--padding:20px 25px 20px 25px;--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px;--min-height:auto;--width:700px;--max-width:min(100%, 700px);--overflow:clip;--border-radius:10px 10px 10px 10px;--box-shadow:0px 4px 6px -2px #10182808, 0px 12px 16px -4px #10182814;background:rgba(35, 35, 35, 1)">
+                  <p class="slate-p _1vo7q450"
+                    style="--padding:4px 0px 4px 0px;--padding-root:4px 30px 4px 30px;--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px;--width:700px;--max-width:min(100%, 700px)">
+                    <span class="_1untytp0"><span style="color:#ffffff">The Anki Remote has been a </span></span><span
+                      class="_1untytp0"><span style="background:#F7CC5C;color:#000000"><strong>game
+                          changer</strong></span></span><span class="_1untytp0"><span style="color:#ffffff">! This
+                        remote makes long Anki sessions more enjoyable and efficient. The Anki Remote team made
+                      </span></span><span class="_1untytp0"><span
+                        style="background:#F7CC5C;color:#000000"><strong>setting up the remote
+                          stress-free</strong></span></span><span class="_1untytp0"><span style="color:#ffffff"> with
+                        the step-by-step guide!</span></span>
+                  </p>
+                  <div class="slate-divider c7sewk0"
+                    style="--width:700px;--max-width:min(100%, 700px);--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px">
+                    <hr contenteditable="false" class="c7sewk1">
+                  </div>
+                  <p class="slate-p _1vo7q450"
+                    style="--padding:4px 0px 4px 0px;--padding-root:4px 30px 4px 30px;--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px;--width:700px;--max-width:min(100%, 700px)">
+                    <span class="_1untytp0"><span
+                        style="color:#ffffff;--font-size:16px;--mobile-font-size:16px"><strong>Angela Acosta
+                        </strong></span></span><span class="_1untytp0">⭐️⭐️⭐️⭐️⭐️</span>
+                  </p>
+                  <p class="slate-p _1vo7q450"
+                    style="--padding:4px 0px 4px 0px;--padding-root:4px 30px 4px 30px;--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px;--width:700px;--max-width:min(100%, 700px)">
+                    <span class="_1untytp0"><span style="color:#ffffff;--font-size:13px;--mobile-font-size:13px">Med
+                        Student</span></span>
+                  </p>
+                </div>
+              </div>
+              <div class="slate-column_item _122mapi0"
+                style="--width:33.333%;--width-float:0.33333;--gap-total-width:calc(var(--gap) * (var(--num-children) - 1));--gap-mobile-total-width:calc(var(--gap-mobile) * (var(--num-children) - 1))">
+                <div role="none"
+                  class="_1bgwy4x2 card slate-container scale-in-grow animated-block-initial _1bgwy4x9 _1bgwy4x0"
+                  style="--padding:20px 25px 20px 25px;--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px;--min-height:auto;--width:700px;--max-width:min(100%, 700px);--overflow:clip;--border-radius:10px 10px 10px 10px;--box-shadow:0px 4px 6px -2px #10182808, 0px 12px 16px -4px #10182814;background:rgba(35, 35, 35, 1)">
+                  <p class="slate-p _1vo7q450"
+                    style="--padding:4px 0px 4px 0px;--padding-root:4px 30px 4px 30px;--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px;--width:700px;--max-width:min(100%, 700px)">
+                    <span class="_1untytp0"><span style="color:#ffffff">I absolutely love my anki remote, it makes the
+                        mountain of cards go by way faster! </span></span><span class="_1untytp0"><span
+                        style="background:#F7CC5C;color:#000000"><strong>I seriously don't leave my house without
+                          it.</strong></span></span><span class="_1untytp0"><span style="color:#ffffff"> It makes
+                        reviewing cards much more enjoyable and efficient.</span></span>
+                  </p>
+                  <div class="slate-divider c7sewk0"
+                    style="--width:700px;--max-width:min(100%, 700px);--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px">
+                    <hr contenteditable="false" class="c7sewk1">
+                  </div>
+                  <p class="slate-p _1vo7q450"
+                    style="--padding:4px 0px 4px 0px;--padding-root:4px 30px 4px 30px;--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px;--width:700px;--max-width:min(100%, 700px)">
+                    <span class="_1untytp0"><span
+                        style="color:#ffffff;--font-size:16px;--mobile-font-size:16px"><strong>Cheyanne Dizon
+                        </strong></span></span><span class="_1untytp0">⭐️⭐️⭐️⭐️⭐️</span>
+                  </p>
+                  <p class="slate-p _1vo7q450"
+                    style="--padding:4px 0px 4px 0px;--padding-root:4px 30px 4px 30px;--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px;--width:700px;--max-width:min(100%, 700px)">
+                    <span class="_1untytp0"><span style="color:#ffffff;--font-size:13px;--mobile-font-size:13px">Med
+                        Student</span></span>
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="slate-column _1j76um0"
+          style="width:1000px;max-width:min(100%, 1000px);--padding:20px 0px 20px 0px;--padding-root:20px 30px 20px 30px;--padding-mobile:5px 0px 5px 0px;--padding-root-mobile:5px 30px 5px 30px;--margin:0px 0px 0px 0px;--gap:30px;--gap-mobile:16px;--gap-mobile-vertical:10px;--border-radius:0px 0px 0px 0px;--box-shadow:none">
+          <div class="_1j76um1">
+            <div class="_1j76umc" style="--min-height:auto;--width:1000px;--column-width:1000px;--num-children:3">
+              <div class="slate-column_item _122mapi0"
+                style="--width:33.333%;--width-float:0.33333;--gap-total-width:calc(var(--gap) * (var(--num-children) - 1));--gap-mobile-total-width:calc(var(--gap-mobile) * (var(--num-children) - 1))">
+                <div role="none"
+                  class="_1bgwy4x2 card slate-container scale-in-grow animated-block-initial _1bgwy4x9 _1bgwy4x0"
+                  style="--padding:20px 25px 20px 25px;--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px;--min-height:auto;--width:700px;--max-width:min(100%, 700px);--overflow:clip;--border-radius:10px 10px 10px 10px;--box-shadow:0px 4px 6px -2px #10182808, 0px 12px 16px -4px #10182814;background:rgba(35, 35, 35, 1)">
+                  <p class="slate-p _1vo7q450"
+                    style="--padding:4px 0px 4px 0px;--padding-root:4px 30px 4px 30px;--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px;--width:700px;--max-width:min(100%, 700px)">
+                    <span class="_1untytp0"><span style="color:#ffffff">The Anki Remote been working great! And I do
+                        feel like I can do my anki more efficiently with the remote! </span></span><span
+                      class="_1untytp0"><span style="background:#F7CC5C;color:#000000"><strong>I like using your company
+                          because</strong></span></span><span class="_1untytp0"><span style="color:#ffffff"> any time
+                        there is an issue with the remote, I have a </span></span><span class="_1untytp0"><span
+                        style="background:#F7CC5C;color:#000000"><strong>direct contact to a customer service base to
+                          get the problem addressed quickly</strong></span></span><span class="_1untytp0"><span
+                        style="color:#ffffff">. I used to use just an amazon remote and it crashed on me plus I had no
+                        tech help when I needed it.</span></span>
+                  </p>
+                  <div class="slate-divider c7sewk0"
+                    style="--width:700px;--max-width:min(100%, 700px);--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px">
+                    <hr contenteditable="false" class="c7sewk1">
+                  </div>
+                  <p class="slate-p _1vo7q450"
+                    style="--padding:4px 0px 4px 0px;--padding-root:4px 30px 4px 30px;--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px;--width:700px;--max-width:min(100%, 700px)">
+                    <span class="_1untytp0"><span
+                        style="color:#ffffff;--font-size:16px;--mobile-font-size:16px"><strong>Claudia Tang
+                        </strong></span></span><span class="_1untytp0">⭐️⭐️⭐️⭐️⭐️</span>
+                  </p>
+                  <p class="slate-p _1vo7q450"
+                    style="--padding:4px 0px 4px 0px;--padding-root:4px 30px 4px 30px;--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px;--width:700px;--max-width:min(100%, 700px)">
+                    <span class="_1untytp0"><span style="color:#ffffff;--font-size:13px;--mobile-font-size:13px">Med
+                        Student</span></span>
+                  </p>
+                </div>
+              </div>
+              <div class="slate-column_item _122mapi0"
+                style="--width:33.333%;--width-float:0.33333;--gap-total-width:calc(var(--gap) * (var(--num-children) - 1));--gap-mobile-total-width:calc(var(--gap-mobile) * (var(--num-children) - 1))">
+                <div role="none"
+                  class="_1bgwy4x2 card slate-container scale-in-grow animated-block-initial _1bgwy4x9 _1bgwy4x0"
+                  style="--padding:20px 25px 20px 25px;--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px;--min-height:auto;--width:700px;--max-width:min(100%, 700px);--overflow:clip;--border-radius:10px 10px 10px 10px;--box-shadow:0px 4px 6px -2px #10182808, 0px 12px 16px -4px #10182814;background:rgba(35, 35, 35, 1)">
+                  <p class="slate-p _1vo7q450"
+                    style="--padding:4px 0px 4px 0px;--padding-root:4px 30px 4px 30px;--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px;--width:700px;--max-width:min(100%, 700px)">
+                    <span class="_1untytp0"><span style="color:#ffffff">The Anki Remote makes things more convenient and
+                      </span></span><span class="_1untytp0"><span style="background:#F7CC5C;color:#000000"><strong>makes
+                          the Anki experience more enjoyable </strong></span></span><span class="_1untytp0"><span
+                        style="color:#ffffff">aka I can put myself in a comfortable study environment, display my anki
+                        on the TV and complete it while reclined on the couch</span></span>
+                  </p>
+                  <div class="slate-divider c7sewk0"
+                    style="--width:700px;--max-width:min(100%, 700px);--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px">
+                    <hr contenteditable="false" class="c7sewk1">
+                  </div>
+                  <p class="slate-p _1vo7q450"
+                    style="--padding:4px 0px 4px 0px;--padding-root:4px 30px 4px 30px;--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px;--width:700px;--max-width:min(100%, 700px)">
+                    <span class="_1untytp0"><span
+                        style="color:#ffffff;--font-size:16px;--mobile-font-size:16px"><strong>Daniel Higgins
+                        </strong></span></span><span class="_1untytp0"><span>⭐️⭐️⭐️⭐️⭐️</span></span>
+                  </p>
+                  <p class="slate-p _1vo7q450"
+                    style="--padding:4px 0px 4px 0px;--padding-root:4px 30px 4px 30px;--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px;--width:700px;--max-width:min(100%, 700px)">
+                    <span class="_1untytp0"><span style="color:#ffffff;--font-size:13px;--mobile-font-size:13px">Med
+                        Student</span></span>
+                  </p>
+                </div>
+              </div>
+              <div class="slate-column_item _122mapi0"
+                style="--width:33.333%;--width-float:0.33333;--gap-total-width:calc(var(--gap) * (var(--num-children) - 1));--gap-mobile-total-width:calc(var(--gap-mobile) * (var(--num-children) - 1))">
+                <div role="none"
+                  class="_1bgwy4x2 card slate-container scale-in-grow animated-block-initial _1bgwy4x9 _1bgwy4x0"
+                  style="--padding:20px 25px 20px 25px;--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px;--min-height:auto;--width:700px;--max-width:min(100%, 700px);--overflow:clip;--border-radius:10px 10px 10px 10px;--box-shadow:0px 4px 6px -2px #10182808, 0px 12px 16px -4px #10182814;background:rgba(35, 35, 35, 1)">
+                  <p class="slate-p _1vo7q450"
+                    style="--padding:4px 0px 4px 0px;--padding-root:4px 30px 4px 30px;--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px;--width:700px;--max-width:min(100%, 700px)">
+                    <span class="_1untytp0"><span style="color:#ffffff">I really love the remote! The
+                      </span></span><span class="_1untytp0"><span style="background:#F7CC5C;color:#000000"><strong>setup
+                          was easy</strong></span></span><span class="_1untytp0"><span style="color:#ffffff"> and it
+                        connected ot my laptop pretty well. Learning the controls was also very easy and it's very
+                        adapting to environments! I was able to connect it to my phone to do anki on the go when
+                        I'm not sitting at my desk! IT makes going through cards </span></span><span
+                      class="_1untytp0"><span style="background:#F7CC5C;color:#000000"><strong>easy and helps me
+                          focus</strong></span></span><span class="_1untytp0"><span style="color:#ffffff"> on what i
+                        need to learn!</span></span>
+                  </p>
+                  <div class="slate-divider c7sewk0"
+                    style="--width:700px;--max-width:min(100%, 700px);--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px">
+                    <hr contenteditable="false" class="c7sewk1">
+                  </div>
+                  <p class="slate-p _1vo7q450"
+                    style="--padding:4px 0px 4px 0px;--padding-root:4px 30px 4px 30px;--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px;--width:700px;--max-width:min(100%, 700px)">
+                    <span class="_1untytp0"><span
+                        style="color:#ffffff;--font-size:16px;--mobile-font-size:16px"><strong>Maame
+                        </strong></span></span><span class="_1untytp0">⭐️⭐️⭐️⭐️⭐️</span>
+                  </p>
+                  <p class="slate-p _1vo7q450"
+                    style="--padding:4px 0px 4px 0px;--padding-root:4px 30px 4px 30px;--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px;--width:700px;--max-width:min(100%, 700px)">
+                    <span class="_1untytp0"><span
+                        style="color:#ffffff;--font-size:13px;--mobile-font-size:13px">Undergraduate
+                        Student</span></span>
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <p class="slate-p _1vo7q450"
+          style="--padding:4px 0px 4px 0px;--padding-root:4px 30px 4px 30px;--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px;--width:700px;--max-width:min(100%, 700px)">
+          <span class="_1untytp0"></span>
+        </p>
+        <div class="slate-button scale-in-grow animated-block-initial _1paom1l0"
+          style="--width:700px;--max-width:min(100%, 700px);--horizontal-alignment:center;--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px;--border-radius:999px 999px 999px 999px;--box-shadow:0 10px 20px -10px #6E79D6">
+          <a href="https://shop.ankiremote.com/products/anki-remote" rel="noreferrer" target="_blank"><button
+              class="_1paom1l4 _1paom1l1 _1paom1l2" style="background:#23CFA4;color:#ffffff" type="button"><span
+                class="_1untytp0"><strong>Join Other Students</strong></span></button></a>
+        </div>
+        <p class="slate-p _1vo7q450"
+          style="--padding:4px 0px 4px 0px;--padding-root:4px 30px 4px 30px;--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px;--width:700px;--max-width:min(100%, 700px)">
+          <span class="_1untytp0"></span>
+        </p>
+        <p class="slate-p _1vo7q450"
+          style="--padding:4px 0px 4px 0px;--padding-root:4px 30px 4px 30px;--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px;--width:700px;--max-width:min(100%, 700px)">
+          <span class="_1untytp0"></span>
+        </p>
+        <h2 class="slate-h2 slide-in-up animated-block-initial ohgk4r0 ohgk4r2"
+          style="--padding:8px 0px 8px 0px;--padding-root:8px 30px 8px 30px;--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px;--width:700px;--max-width:min(100%, 700px);text-align:center">
+          <span class="_1untytp0"><span style="color:#ffffff">Even More Testimonials</span></span>
+        </h2>
+        <div class="slate-column _1j76um0"
+          style="width:1000px;max-width:min(100%, 1000px);--padding:20px 0px 20px 0px;--padding-root:20px 30px 20px 30px;--padding-mobile:5px 0px 5px 0px;--padding-root-mobile:5px 30px 5px 30px;--margin:0px 0px 0px 0px;--gap:30px;--gap-mobile:16px;--gap-mobile-vertical:10px;--border-radius:0px 0px 0px 0px;--box-shadow:none">
+          <div class="_1j76um1">
+            <div class="_1j76umc" style="--min-height:auto;--width:1000px;--column-width:1000px;--num-children:3">
+              <div class="slate-column_item _122mapi0"
+                style="--width:33.333%;--width-float:0.33333;--gap-total-width:calc(var(--gap) * (var(--num-children) - 1));--gap-mobile-total-width:calc(var(--gap-mobile) * (var(--num-children) - 1))">
+                <div role="none"
+                  class="_1bgwy4x2 card slate-container scale-in-grow animated-block-initial _1bgwy4x9 _1bgwy4x0"
+                  style="--padding:20px 25px 20px 25px;--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px;--min-height:auto;--width:700px;--max-width:min(100%, 700px);--overflow:clip;--border-radius:10px 10px 10px 10px;--box-shadow:0px 4px 6px -2px #10182808, 0px 12px 16px -4px #10182814;background:rgba(35, 35, 35, 1)">
+                  <div class="slate-media_embed _6ae3e46e _1h3aayo0"
+                    style="width:271.7421875px;max-width:min(100%, 700px);min-height:459px;--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px">
+                    <div contenteditable="false"><iframe width="469" height="834"
+                        src="https://www.youtube.com/embed/7H3i_aJAwSw"
+                        title="How does Anki Remote help in getting through Anki cards? #anki" frameborder="0"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                        allowfullscreen=""></iframe></div>
+                  </div>
+                  <div class="slate-divider c7sewk0"
+                    style="--width:700px;--max-width:min(100%, 700px);--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px">
+                    <hr contenteditable="false" class="c7sewk1">
+                  </div>
+                  <p class="slate-p _1vo7q450"
+                    style="--padding:4px 0px 4px 0px;--padding-root:4px 30px 4px 30px;--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px;--width:300px;--max-width:min(100%, 700px);text-align:left">
+                    <span class="_1untytp0"><span
+                        style="color:#ffffff;--font-size:16px;--mobile-font-size:16px"><strong>Aidan Scagel
+                        </strong></span></span><span class="_1untytp0">⭐️⭐️⭐️⭐️⭐️</span>
+                  </p>
+                  <p class="slate-p _1vo7q450"
+                    style="--padding:4px 0px 4px 0px;--padding-root:4px 30px 4px 30px;--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px;--width:700px;--max-width:min(100%, 700px)">
+                    <span class="_1untytp0"><span style="color:#ffffff;--font-size:13px;--mobile-font-size:13px">Med
+                        Student</span></span>
+                  </p>
+                </div>
+              </div>
+              <div class="slate-column_item _122mapi0"
+                style="--width:33.333%;--width-float:0.33333;--gap-total-width:calc(var(--gap) * (var(--num-children) - 1));--gap-mobile-total-width:calc(var(--gap-mobile) * (var(--num-children) - 1))">
+                <div role="none"
+                  class="_1bgwy4x2 card slate-container scale-in-grow animated-block-initial _1bgwy4x9 _1bgwy4x0"
+                  style="--padding:20px 25px 20px 25px;--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px;--min-height:auto;--width:700px;--max-width:min(100%, 700px);--overflow:clip;--border-radius:10px 10px 10px 10px;--box-shadow:0px 4px 6px -2px #10182808, 0px 12px 16px -4px #10182814;background:rgba(35, 35, 35, 1)">
+                  <div class="slate-media_embed _37de49b4 _1h3aayo0"
+                    style="width:271.7421875px;max-width:min(100%, 700px);min-height:459px;--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px">
+                    <div contenteditable="false"><iframe width="1239" height="697"
+                        src="https://www.youtube.com/embed/Rmeh2eJ8dMQ" title="Why I got an Anki Remote?"
+                        frameborder="0"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                        allowfullscreen=""></iframe></div>
+                  </div>
+                  <div class="slate-divider c7sewk0"
+                    style="--width:700px;--max-width:min(100%, 700px);--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px">
+                    <hr contenteditable="false" class="c7sewk1">
+                  </div>
+                  <p class="slate-p _1vo7q450"
+                    style="--padding:4px 0px 4px 0px;--padding-root:4px 30px 4px 30px;--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px;--width:300px;--max-width:min(100%, 700px);text-align:left">
+                    <span class="_1untytp0"><span
+                        style="color:#ffffff;--font-size:16px;--mobile-font-size:16px"><strong>Ben &amp; Anna
+                        </strong></span></span><span class="_1untytp0">⭐️⭐️⭐️⭐️⭐️</span>
+                  </p>
+                  <p class="slate-p _1vo7q450"
+                    style="--padding:4px 0px 4px 0px;--padding-root:4px 30px 4px 30px;--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px;--width:700px;--max-width:min(100%, 700px)">
+                    <span class="_1untytp0"><span style="color:#ffffff;--font-size:13px;--mobile-font-size:13px">Med
+                        &amp; Nursing Students</span></span>
+                  </p>
+                </div>
+              </div>
+              <div class="slate-column_item _122mapi0"
+                style="--width:33.333%;--width-float:0.33333;--gap-total-width:calc(var(--gap) * (var(--num-children) - 1));--gap-mobile-total-width:calc(var(--gap-mobile) * (var(--num-children) - 1))">
+                <div role="none"
+                  class="_1bgwy4x2 card slate-container scale-in-grow animated-block-initial _1bgwy4x9 _1bgwy4x0"
+                  style="--padding:20px 25px 20px 25px;--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px;--min-height:auto;--width:700px;--max-width:min(100%, 700px);--overflow:clip;--border-radius:10px 10px 10px 10px;--box-shadow:0px 4px 6px -2px #10182808, 0px 12px 16px -4px #10182814;background:rgba(35, 35, 35, 1)">
+                  <div class="slate-media_embed _4dd4e429 _1h3aayo0"
+                    style="width:285.328125px;max-width:min(100%, 700px);min-height:460px;--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px">
+                    <div contenteditable="false"><iframe width="469" height="834"
+                        src="https://www.youtube.com/embed/MokZ5Gw6RF8"
+                        title="The only reason I like doing Anki  #anki #ankiremote" frameborder="0"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                        allowfullscreen=""></iframe></div>
+                  </div>
+                  <div class="slate-divider c7sewk0"
+                    style="--width:700px;--max-width:min(100%, 700px);--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px">
+                    <hr contenteditable="false" class="c7sewk1">
+                  </div>
+                  <p class="slate-p _1vo7q450"
+                    style="--padding:4px 0px 4px 0px;--padding-root:4px 30px 4px 30px;--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px;--width:300px;--max-width:min(100%, 700px);text-align:left">
+                    <span class="_1untytp0"><span
+                        style="color:#ffffff;--font-size:16px;--mobile-font-size:16px"><strong>Candice
+                        </strong></span></span><span class="_1untytp0">⭐️⭐️⭐️⭐️⭐️</span>
+                  </p>
+                  <p class="slate-p _1vo7q450"
+                    style="--padding:4px 0px 4px 0px;--padding-root:4px 30px 4px 30px;--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px;--width:700px;--max-width:min(100%, 700px)">
+                    <span class="_1untytp0"><span style="color:#ffffff;--font-size:13px;--mobile-font-size:13px">Med
+                        Student</span></span>
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="slate-column _1j76um0"
+          style="width:1000px;max-width:min(100%, 1000px);--padding:20px 0px 20px 0px;--padding-root:20px 30px 20px 30px;--padding-mobile:5px 0px 5px 0px;--padding-root-mobile:5px 30px 5px 30px;--margin:0px 0px 0px 0px;--gap:30px;--gap-mobile:16px;--gap-mobile-vertical:10px;--border-radius:0px 0px 0px 0px;--box-shadow:none">
+          <div class="_1j76um1">
+            <div class="_1j76umc" style="--min-height:auto;--width:1000px;--column-width:1000px;--num-children:3">
+              <div class="slate-column_item _122mapi0"
+                style="--width:33.333%;--width-float:0.33333;--gap-total-width:calc(var(--gap) * (var(--num-children) - 1));--gap-mobile-total-width:calc(var(--gap-mobile) * (var(--num-children) - 1))">
+                <div role="none"
+                  class="_1bgwy4x2 _1bgwy4x5 card slate-container scale-in-grow animated-block-initial _1bgwy4x9 _1bgwy4x0"
+                  style="--padding:20px 25px 20px 25px;--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px;--min-height:auto;--width:700px;--max-width:min(100%, 700px);--overflow:clip;--border-radius:10px 10px 10px 10px;--box-shadow:0px 4px 6px -2px #10182808, 0px 12px 16px -4px #10182814;background:rgba(35, 35, 35, 1)">
+                  <p class="slate-p _1vo7q450"
+                    style="--padding:4px 0px 4px 0px;--padding-root:4px 30px 4px 30px;--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px;--width:700px;--max-width:min(100%, 700px)">
+                    <span class="_1untytp0"><span style="background:#F7CC5C;color:#000000"><strong>I love my Anki
+                          Remote</strong></span></span><span class="_1untytp0"><span style="color:#ffffff">. I
+                        didn't really think it would </span></span><span class="_1untytp0"><span
+                        style="background:#F7CC5C;color:#000000"><strong>save me time</strong></span></span><span
+                      class="_1untytp0"><span style="color:#ffffff"> but it definitely does, even compared to other
+                        remotes since they don't have as much functionality with the keys. It gets me through more
+                        cards because I can sit by and relax. I also </span></span><span class="_1untytp0"><span
+                        style="background:#F7CC5C;color:#000000"><strong>love that I am not wearing out my spacebar on
+                          my computer</strong></span></span><span class="_1untytp0"><span style="color:#ffffff">. I have
+                        also shared you guys with many of my friends in medical school. Thank you for your wonderful
+                        product.</span></span><span class="_1untytp0">.</span>
+                  </p>
+                  <div class="slate-divider c7sewk0"
+                    style="--width:700px;--max-width:min(100%, 700px);--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px">
+                    <hr contenteditable="false" class="c7sewk1">
+                  </div>
+                  <p class="slate-p _1vo7q450"
+                    style="--padding:4px 0px 4px 0px;--padding-root:4px 30px 4px 30px;--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px;--width:700px;--max-width:min(100%, 700px)">
+                    <span class="_1untytp0"><span
+                        style="color:#ffffff;--font-size:16px;--mobile-font-size:16px"><strong>Bridget Gunter
+                        </strong></span></span><span class="_1untytp0">⭐️⭐️⭐️⭐️⭐️</span>
+                  </p>
+                  <p class="slate-p _1vo7q450"
+                    style="--padding:4px 0px 4px 0px;--padding-root:4px 30px 4px 30px;--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px;--width:700px;--max-width:min(100%, 700px)">
+                    <span class="_1untytp0"><span style="color:#ffffff;--font-size:13px;--mobile-font-size:13px">Med
+                        Student</span></span>
+                  </p>
+                </div>
+              </div>
+              <div class="slate-column_item _122mapi0"
+                style="--width:33.333%;--width-float:0.33333;--gap-total-width:calc(var(--gap) * (var(--num-children) - 1));--gap-mobile-total-width:calc(var(--gap-mobile) * (var(--num-children) - 1))">
+                <div role="none"
+                  class="_1bgwy4x2 card slate-container scale-in-grow animated-block-initial _1bgwy4x9 _1bgwy4x0"
+                  style="--padding:20px 25px 20px 25px;--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px;--min-height:auto;--width:700px;--max-width:min(100%, 700px);--overflow:clip;--border-radius:10px 10px 10px 10px;--box-shadow:0px 4px 6px -2px #10182808, 0px 12px 16px -4px #10182814;background:rgba(35, 35, 35, 1)">
+                  <p class="slate-p _1vo7q450"
+                    style="--padding:4px 0px 4px 0px;--padding-root:4px 30px 4px 30px;--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px;--width:700px;--max-width:min(100%, 700px)">
+                    <span class="_1untytp0"><span style="color:#ffffff">I love my anki remote, it makes my morning
+                        studying hours so easy and effective and </span></span><span class="_1untytp0"><span
+                        style="background:#F7CC5C;color:#000000"><strong>I get studying done hours earlier than without
+                          it</strong></span></span><span class="_1untytp0"><span style="color:#ffffff">! I take it with
+                        me wherever I go and it's made my medical journey a lot easier :) </span></span>
+                  </p>
+                  <div class="slate-divider c7sewk0"
+                    style="--width:700px;--max-width:min(100%, 700px);--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px">
+                    <hr contenteditable="false" class="c7sewk1">
+                  </div>
+                  <p class="slate-p _1vo7q450"
+                    style="--padding:4px 0px 4px 0px;--padding-root:4px 30px 4px 30px;--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px;--width:700px;--max-width:min(100%, 700px)">
+                    <span class="_1untytp0"><span
+                        style="color:#ffffff;--font-size:16px;--mobile-font-size:16px"><strong>Zayan Musa
+                        </strong></span></span><span class="_1untytp0"><span>⭐️⭐️⭐️⭐️⭐️</span></span>
+                  </p>
+                  <p class="slate-p _1vo7q450"
+                    style="--padding:4px 0px 4px 0px;--padding-root:4px 30px 4px 30px;--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px;--width:700px;--max-width:min(100%, 700px)">
+                    <span class="_1untytp0"><span style="color:#ffffff;--font-size:13px;--mobile-font-size:13px">Med
+                        Student</span></span>
+                  </p>
+                </div>
+              </div>
+              <div class="slate-column_item _122mapi0"
+                style="--width:33.333%;--width-float:0.33333;--gap-total-width:calc(var(--gap) * (var(--num-children) - 1));--gap-mobile-total-width:calc(var(--gap-mobile) * (var(--num-children) - 1))">
+                <div role="none"
+                  class="_1bgwy4x2 card slate-container scale-in-grow animated-block-initial _1bgwy4x9 _1bgwy4x0"
+                  style="--padding:20px 25px 20px 25px;--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px;--min-height:auto;--width:700px;--max-width:min(100%, 700px);--overflow:clip;--border-radius:10px 10px 10px 10px;--box-shadow:0px 4px 6px -2px #10182808, 0px 12px 16px -4px #10182814;background:rgba(35, 35, 35, 1)">
+                  <p class="slate-p _1vo7q450"
+                    style="--padding:4px 0px 4px 0px;--padding-root:4px 30px 4px 30px;--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px;--width:700px;--max-width:min(100%, 700px)">
+                    <span class="_1untytp0"><span style="color:#ffffff">I love how the remote makes studying both fun
+                        and convenient! It definitely allows me to learn without being tied to chair all day! Also, the
+                      </span></span><span class="_1untytp0"><span
+                        style="background:#F7CC5C;color:#000000"><strong>sizing is perfect</strong></span></span><span
+                      class="_1untytp0"><span style="color:#ffffff"> and super easy to carry around. Overall, this
+                        remote has been a game changer in my studies!</span></span>
+                  </p>
+                  <div class="slate-divider c7sewk0"
+                    style="--width:700px;--max-width:min(100%, 700px);--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px">
+                    <hr contenteditable="false" class="c7sewk1">
+                  </div>
+                  <p class="slate-p _1vo7q450"
+                    style="--padding:4px 0px 4px 0px;--padding-root:4px 30px 4px 30px;--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px;--width:700px;--max-width:min(100%, 700px)">
+                    <span class="_1untytp0"><span
+                        style="color:#ffffff;--font-size:16px;--mobile-font-size:16px"><strong>Joanne Mai
+                        </strong></span></span><span class="_1untytp0">⭐️⭐️⭐️⭐️⭐️</span><span class="_1untytp0"><span
+                        style="color:#ffffff;--font-size:16px;--mobile-font-size:16px"><strong> </strong></span></span>
+                  </p>
+                  <p class="slate-p _1vo7q450"
+                    style="--padding:4px 0px 4px 0px;--padding-root:4px 30px 4px 30px;--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px;--width:700px;--max-width:min(100%, 700px)">
+                    <span class="_1untytp0"><span style="color:#ffffff;--font-size:13px;--mobile-font-size:13px">Med
+                        Student</span></span>
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="slate-column _1j76um0"
+          style="width:1000px;max-width:min(100%, 1000px);--padding:20px 0px 20px 0px;--padding-root:20px 30px 20px 30px;--padding-mobile:5px 0px 5px 0px;--padding-root-mobile:5px 30px 5px 30px;--margin:0px 0px 0px 0px;--gap:30px;--gap-mobile:16px;--gap-mobile-vertical:10px;--border-radius:0px 0px 0px 0px;--box-shadow:none">
+          <div class="_1j76um1">
+            <div class="_1j76umc" style="--min-height:auto;--width:1000px;--column-width:1000px;--num-children:3">
+              <div class="slate-column_item _122mapi0"
+                style="--width:33.333%;--width-float:0.33333;--gap-total-width:calc(var(--gap) * (var(--num-children) - 1));--gap-mobile-total-width:calc(var(--gap-mobile) * (var(--num-children) - 1))">
+                <div role="none"
+                  class="_1bgwy4x2 card slate-container scale-in-grow animated-block-initial _1bgwy4x9 _1bgwy4x0"
+                  style="--padding:20px 25px 20px 25px;--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px;--min-height:auto;--width:700px;--max-width:min(100%, 700px);--overflow:clip;--border-radius:10px 10px 10px 10px;--box-shadow:0px 4px 6px -2px #10182808, 0px 12px 16px -4px #10182814;background:rgba(35, 35, 35, 1)">
+                  <p class="slate-p _1vo7q450"
+                    style="--padding:4px 0px 4px 0px;--padding-root:4px 30px 4px 30px;--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px;--width:700px;--max-width:min(100%, 700px)">
+                    <span class="_1untytp0"><span style="color:#ffffff">I love it! It's been </span></span><span
+                      class="_1untytp0"><span style="background:#F7CC5C;color:#000000"><strong>really helpful for
+                          getting through my cards quickly.</strong></span></span><span class="_1untytp0"><span
+                        style="color:#ffffff"> I've never been someone that stuck with Anki, and even though
+                        I'm not perfect, I'm much more consistent now!</span></span>
+                  </p>
+                  <div class="slate-divider c7sewk0"
+                    style="--width:700px;--max-width:min(100%, 700px);--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px">
+                    <hr contenteditable="false" class="c7sewk1">
+                  </div>
+                  <p class="slate-p _1vo7q450"
+                    style="--padding:4px 0px 4px 0px;--padding-root:4px 30px 4px 30px;--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px;--width:700px;--max-width:min(100%, 700px)">
+                    <span class="_1untytp0"><span
+                        style="color:#ffffff;--font-size:16px;--mobile-font-size:16px"><strong>Sarah Kate
+                        </strong></span></span><span class="_1untytp0"><span>⭐️⭐️⭐️⭐️⭐️</span></span>
+                  </p>
+                  <p class="slate-p _1vo7q450"
+                    style="--padding:4px 0px 4px 0px;--padding-root:4px 30px 4px 30px;--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px;--width:700px;--max-width:min(100%, 700px)">
+                    <span class="_1untytp0"><span style="color:#ffffff;--font-size:13px;--mobile-font-size:13px">Med
+                        Student</span></span>
+                  </p>
+                </div>
+              </div>
+              <div class="slate-column_item _122mapi0"
+                style="--width:33.333%;--width-float:0.33333;--gap-total-width:calc(var(--gap) * (var(--num-children) - 1));--gap-mobile-total-width:calc(var(--gap-mobile) * (var(--num-children) - 1))">
+                <div role="none"
+                  class="_1bgwy4x2 card slate-container scale-in-grow animated-block-initial _1bgwy4x9 _1bgwy4x0"
+                  style="--padding:20px 25px 20px 25px;--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px;--min-height:auto;--width:700px;--max-width:min(100%, 700px);--overflow:clip;--border-radius:10px 10px 10px 10px;--box-shadow:0px 4px 6px -2px #10182808, 0px 12px 16px -4px #10182814;background:rgba(35, 35, 35, 1)">
+                  <p class="slate-p _1vo7q450"
+                    style="--padding:4px 0px 4px 0px;--padding-root:4px 30px 4px 30px;--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px;--width:700px;--max-width:min(100%, 700px)">
+                    <span class="_1untytp0"><span style="color:#ffffff">I love my anki remote, it makes my morning
+                        studying hours so easy and effective and </span></span><span class="_1untytp0"><span
+                        style="background:#F7CC5C;color:#000000"><strong>I get studying done hours earlier than without
+                          it</strong></span></span><span class="_1untytp0"><span style="color:#ffffff">! I take it with
+                        me wherever I go and it's made my medical journey a lot easier :) </span></span>
+                  </p>
+                  <div class="slate-divider c7sewk0"
+                    style="--width:700px;--max-width:min(100%, 700px);--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px">
+                    <hr contenteditable="false" class="c7sewk1">
+                  </div>
+                  <p class="slate-p _1vo7q450"
+                    style="--padding:4px 0px 4px 0px;--padding-root:4px 30px 4px 30px;--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px;--width:700px;--max-width:min(100%, 700px)">
+                    <span class="_1untytp0"><span
+                        style="color:#ffffff;--font-size:16px;--mobile-font-size:16px"><strong>Zayan Musa
+                        </strong></span></span><span class="_1untytp0"><span>⭐️⭐️⭐️⭐️⭐️</span></span>
+                  </p>
+                  <p class="slate-p _1vo7q450"
+                    style="--padding:4px 0px 4px 0px;--padding-root:4px 30px 4px 30px;--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px;--width:700px;--max-width:min(100%, 700px)">
+                    <span class="_1untytp0"><span style="color:#ffffff;--font-size:13px;--mobile-font-size:13px">Med
+                        Student</span></span>
+                  </p>
+                </div>
+              </div>
+              <div class="slate-column_item _122mapi0"
+                style="--width:33.333%;--width-float:0.33333;--gap-total-width:calc(var(--gap) * (var(--num-children) - 1));--gap-mobile-total-width:calc(var(--gap-mobile) * (var(--num-children) - 1))">
+                <div role="none"
+                  class="_1bgwy4x2 card slate-container scale-in-grow animated-block-initial _1bgwy4x9 _1bgwy4x0"
+                  style="--padding:20px 25px 20px 25px;--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px;--min-height:auto;--width:700px;--max-width:min(100%, 700px);--overflow:clip;--border-radius:10px 10px 10px 10px;--box-shadow:0px 4px 6px -2px #10182808, 0px 12px 16px -4px #10182814;background:rgba(35, 35, 35, 1)">
+                  <p class="slate-p _1vo7q450"
+                    style="--padding:4px 0px 4px 0px;--padding-root:4px 30px 4px 30px;--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px;--width:700px;--max-width:min(100%, 700px)">
+                    <span class="_1untytp0"><span style="color:#ffffff">I love how the remote makes studying both fun
+                        and convenient! It definitely allows me to learn without being tied to chair all day! Also, the
+                      </span></span><span class="_1untytp0"><span
+                        style="background:#F7CC5C;color:#000000"><strong>sizing is perfect</strong></span></span><span
+                      class="_1untytp0"><span style="color:#ffffff"> and super easy to carry around. Overall, this
+                        remote has been a game changer in my studies!</span></span>
+                  </p>
+                  <div class="slate-divider c7sewk0"
+                    style="--width:700px;--max-width:min(100%, 700px);--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px">
+                    <hr contenteditable="false" class="c7sewk1">
+                  </div>
+                  <p class="slate-p _1vo7q450"
+                    style="--padding:4px 0px 4px 0px;--padding-root:4px 30px 4px 30px;--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px;--width:700px;--max-width:min(100%, 700px)">
+                    <span class="_1untytp0"><span
+                        style="color:#ffffff;--font-size:16px;--mobile-font-size:16px"><strong>Joanne Mai
+                        </strong></span></span><span class="_1untytp0">⭐️⭐️⭐️⭐️⭐️</span><span class="_1untytp0"><span
+                        style="color:#ffffff;--font-size:16px;--mobile-font-size:16px"><strong> </strong></span></span>
+                  </p>
+                  <p class="slate-p _1vo7q450"
+                    style="--padding:4px 0px 4px 0px;--padding-root:4px 30px 4px 30px;--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px;--width:700px;--max-width:min(100%, 700px)">
+                    <span class="_1untytp0"><span style="color:#ffffff;--font-size:13px;--mobile-font-size:13px">Med
+                        Student</span></span>
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="slate-column _1j76um0"
+          style="width:1000px;max-width:min(100%, 1000px);--padding:20px 0px 20px 0px;--padding-root:20px 30px 20px 30px;--padding-mobile:5px 0px 5px 0px;--padding-root-mobile:5px 30px 5px 30px;--margin:0px 0px 0px 0px;--gap:30px;--gap-mobile:16px;--gap-mobile-vertical:10px;--border-radius:0px 0px 0px 0px;--box-shadow:none">
+          <div class="_1j76um1">
+            <div class="_1j76umc" style="--min-height:auto;--width:1000px;--column-width:1000px;--num-children:3">
+              <div class="slate-column_item _122mapi0"
+                style="--width:33.333%;--width-float:0.33333;--gap-total-width:calc(var(--gap) * (var(--num-children) - 1));--gap-mobile-total-width:calc(var(--gap-mobile) * (var(--num-children) - 1))">
+                <div role="none"
+                  class="_1bgwy4x2 card slate-container scale-in-grow animated-block-initial _1bgwy4x9 _1bgwy4x0"
+                  style="--padding:20px 25px 20px 25px;--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px;--min-height:auto;--width:700px;--max-width:min(100%, 700px);--overflow:clip;--border-radius:10px 10px 10px 10px;--box-shadow:0px 4px 6px -2px #10182808, 0px 12px 16px -4px #10182814;background:rgba(35, 35, 35, 1)">
+                  <p class="slate-p _1vo7q450"
+                    style="--padding:4px 0px 4px 0px;--padding-root:4px 30px 4px 30px;--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px;--width:700px;--max-width:min(100%, 700px)">
+                    <span class="_1untytp0"><span style="color:#ffffff">I love the remote a lot! I really like how
+                        everything I need is mapped and the </span></span><span class="_1untytp0"><span
+                        style="background:#F7CC5C;color:#000000"><strong>battery lasts a very long
+                          time.</strong></span></span>
+                  </p>
+                  <div class="slate-divider c7sewk0"
+                    style="--width:700px;--max-width:min(100%, 700px);--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px">
+                    <hr contenteditable="false" class="c7sewk1">
+                  </div>
+                  <p class="slate-p _1vo7q450"
+                    style="--padding:4px 0px 4px 0px;--padding-root:4px 30px 4px 30px;--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px;--width:700px;--max-width:min(100%, 700px)">
+                    <span class="_1untytp0"><span
+                        style="color:#ffffff;--font-size:16px;--mobile-font-size:16px"><strong>Andrew Galfano
+                        </strong></span></span><span class="_1untytp0"><span>⭐️⭐️⭐️⭐️⭐️</span></span>
+                  </p>
+                  <p class="slate-p _1vo7q450"
+                    style="--padding:4px 0px 4px 0px;--padding-root:4px 30px 4px 30px;--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px;--width:700px;--max-width:min(100%, 700px)">
+                    <span class="_1untytp0"><span style="color:#ffffff;--font-size:13px;--mobile-font-size:13px">Med
+                        Student</span></span>
+                  </p>
+                </div>
+              </div>
+              <div class="slate-column_item _122mapi0"
+                style="--width:33.333%;--width-float:0.33333;--gap-total-width:calc(var(--gap) * (var(--num-children) - 1));--gap-mobile-total-width:calc(var(--gap-mobile) * (var(--num-children) - 1))">
+                <div role="none"
+                  class="_1bgwy4x2 card slate-container scale-in-grow animated-block-initial _1bgwy4x9 _1bgwy4x0"
+                  style="--padding:20px 25px 20px 25px;--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px;--min-height:auto;--width:700px;--max-width:min(100%, 700px);--overflow:clip;--border-radius:10px 10px 10px 10px;--box-shadow:0px 4px 6px -2px #10182808, 0px 12px 16px -4px #10182814;background:rgba(35, 35, 35, 1)">
+                  <p class="slate-p _1vo7q450"
+                    style="--padding:4px 0px 4px 0px;--padding-root:4px 30px 4px 30px;--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px;--width:700px;--max-width:min(100%, 700px)">
+                    <span class="_1untytp0"><span style="color:#ffffff">It's working great </span></span><span
+                      class="_1untytp0"><span style="background:#F7CC5C;color:#000000"><strong>I use it every
+                          day</strong></span></span><span class="_1untytp0"><span style="color:#ffffff">. Definitely has
+                        made studying easier. It's amazing and my productivity is quite good these days because of
+                        it. </span></span>
+                  </p>
+                  <div class="slate-divider c7sewk0"
+                    style="--width:700px;--max-width:min(100%, 700px);--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px">
+                    <hr contenteditable="false" class="c7sewk1">
+                  </div>
+                  <p class="slate-p _1vo7q450"
+                    style="--padding:4px 0px 4px 0px;--padding-root:4px 30px 4px 30px;--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px;--width:700px;--max-width:min(100%, 700px)">
+                    <span class="_1untytp0"><span
+                        style="color:#ffffff;--font-size:16px;--mobile-font-size:16px"><strong>Akshay Patel
+                        </strong></span></span><span class="_1untytp0"><span>⭐️⭐️⭐️⭐️⭐️</span></span>
+                  </p>
+                  <p class="slate-p _1vo7q450"
+                    style="--padding:4px 0px 4px 0px;--padding-root:4px 30px 4px 30px;--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px;--width:700px;--max-width:min(100%, 700px)">
+                    <span class="_1untytp0"><span style="color:#ffffff;--font-size:13px;--mobile-font-size:13px">Med
+                        Student</span></span>
+                  </p>
+                </div>
+              </div>
+              <div class="slate-column_item _122mapi0"
+                style="--width:33.333%;--width-float:0.33333;--gap-total-width:calc(var(--gap) * (var(--num-children) - 1));--gap-mobile-total-width:calc(var(--gap-mobile) * (var(--num-children) - 1))">
+                <div role="none"
+                  class="_1bgwy4x2 card slate-container scale-in-grow animated-block-initial _1bgwy4x9 _1bgwy4x0"
+                  style="--padding:20px 25px 20px 25px;--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px;--min-height:auto;--width:700px;--max-width:min(100%, 700px);--overflow:clip;--border-radius:10px 10px 10px 10px;--box-shadow:0px 4px 6px -2px #10182808, 0px 12px 16px -4px #10182814;background:rgba(35, 35, 35, 1)">
+                  <p class="slate-p _1vo7q450"
+                    style="--padding:4px 0px 4px 0px;--padding-root:4px 30px 4px 30px;--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px;--width:700px;--max-width:min(100%, 700px)">
+                    <span class="_1untytp0"><span style="color:#ffffff">This Anki Controller is so good. It has made
+                        Anki so much better. </span></span><span class="_1untytp0"><span
+                        style="background:#F7CC5C;color:#000000"><strong>Highly recommend to
+                          everyone</strong></span></span><span class="_1untytp0"><span style="color:#ffffff"> that wants
+                        to get the most out of Anki.</span></span>
+                  </p>
+                  <div class="slate-divider c7sewk0"
+                    style="--width:700px;--max-width:min(100%, 700px);--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px">
+                    <hr contenteditable="false" class="c7sewk1">
+                  </div>
+                  <p class="slate-p _1vo7q450"
+                    style="--padding:4px 0px 4px 0px;--padding-root:4px 30px 4px 30px;--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px;--width:700px;--max-width:min(100%, 700px)">
+                    <span class="_1untytp0"><span
+                        style="color:#ffffff;--font-size:16px;--mobile-font-size:16px"><strong>Laila Elias
+                        </strong></span></span><span class="_1untytp0"><span>⭐️⭐️⭐️⭐️⭐️</span></span>
+                  </p>
+                  <p class="slate-p _1vo7q450"
+                    style="--padding:4px 0px 4px 0px;--padding-root:4px 30px 4px 30px;--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px;--width:700px;--max-width:min(100%, 700px)">
+                    <span class="_1untytp0"><span style="color:#ffffff;--font-size:13px;--mobile-font-size:13px">Med
+                        Student</span></span>
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="slate-column _1j76um0"
+          style="width:1000px;max-width:min(100%, 1000px);--padding:20px 0px 20px 0px;--padding-root:20px 30px 20px 30px;--padding-mobile:5px 0px 5px 0px;--padding-root-mobile:5px 30px 5px 30px;--margin:0px 0px 0px 0px;--gap:30px;--gap-mobile:16px;--gap-mobile-vertical:10px;--border-radius:0px 0px 0px 0px;--box-shadow:none">
+          <div class="_1j76um1">
+            <div class="_1j76umc" style="--min-height:auto;--width:1000px;--column-width:1000px;--num-children:3">
+              <div class="slate-column_item _122mapi0"
+                style="--width:33.333%;--width-float:0.33333;--gap-total-width:calc(var(--gap) * (var(--num-children) - 1));--gap-mobile-total-width:calc(var(--gap-mobile) * (var(--num-children) - 1))">
+                <div role="none"
+                  class="_1bgwy4x2 card slate-container scale-in-grow animated-block-initial _1bgwy4x9 _1bgwy4x0"
+                  style="--padding:20px 25px 20px 25px;--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px;--min-height:auto;--width:700px;--max-width:min(100%, 700px);--overflow:clip;--border-radius:10px 10px 10px 10px;--box-shadow:0px 4px 6px -2px #10182808, 0px 12px 16px -4px #10182814;background:rgba(35, 35, 35, 1)">
+                  <p class="slate-p _1vo7q450"
+                    style="--padding:4px 0px 4px 0px;--padding-root:4px 30px 4px 30px;--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px;--width:700px;--max-width:min(100%, 700px)">
+                    <span class="_1untytp0"><span style="color:#ffffff">The remote is functional eloquently! The
+                      </span></span><span class="_1untytp0"><span style="background:#F7CC5C;color:#000000"><strong>best
+                          part is the lack of clicking noises</strong></span></span><span class="_1untytp0"><span
+                        style="color:#ffffff"> when i do my cards at the crack of dawn, haha!</span></span>
+                  </p>
+                  <div class="slate-divider c7sewk0"
+                    style="--width:700px;--max-width:min(100%, 700px);--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px">
+                    <hr contenteditable="false" class="c7sewk1">
+                  </div>
+                  <p class="slate-p _1vo7q450"
+                    style="--padding:4px 0px 4px 0px;--padding-root:4px 30px 4px 30px;--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px;--width:700px;--max-width:min(100%, 700px)">
+                    <span class="_1untytp0"><span
+                        style="color:#ffffff;--font-size:16px;--mobile-font-size:16px"><strong>Ben Rourke
+                        </strong></span></span><span class="_1untytp0"><span>⭐️⭐️⭐️⭐️⭐️</span></span>
+                  </p>
+                  <p class="slate-p _1vo7q450"
+                    style="--padding:4px 0px 4px 0px;--padding-root:4px 30px 4px 30px;--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px;--width:700px;--max-width:min(100%, 700px)">
+                    <span class="_1untytp0"><span style="color:#ffffff;--font-size:13px;--mobile-font-size:13px">Med
+                        Student</span></span>
+                  </p>
+                </div>
+              </div>
+              <div class="slate-column_item _122mapi0"
+                style="--width:33.333%;--width-float:0.33333;--gap-total-width:calc(var(--gap) * (var(--num-children) - 1));--gap-mobile-total-width:calc(var(--gap-mobile) * (var(--num-children) - 1))">
+                <div role="none"
+                  class="_1bgwy4x2 card slate-container scale-in-grow animated-block-initial _1bgwy4x9 _1bgwy4x0"
+                  style="--padding:20px 25px 20px 25px;--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px;--min-height:auto;--width:700px;--max-width:min(100%, 700px);--overflow:clip;--border-radius:10px 10px 10px 10px;--box-shadow:0px 4px 6px -2px #10182808, 0px 12px 16px -4px #10182814;background:rgba(35, 35, 35, 1)">
+                  <p class="slate-p _1vo7q450"
+                    style="--padding:4px 0px 4px 0px;--padding-root:4px 30px 4px 30px;--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px;--width:700px;--max-width:min(100%, 700px)">
+                    <span class="_1untytp0"><span style="color:#ffffff">It's working great </span></span><span
+                      class="_1untytp0"><span style="background:#F7CC5C;color:#000000"><strong>I use it every
+                          day</strong></span></span><span class="_1untytp0"><span style="color:#ffffff">. Definitely has
+                        made studying easier. </span></span>
+                  </p>
+                  <div class="slate-divider c7sewk0"
+                    style="--width:700px;--max-width:min(100%, 700px);--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px">
+                    <hr contenteditable="false" class="c7sewk1">
+                  </div>
+                  <p class="slate-p _1vo7q450"
+                    style="--padding:4px 0px 4px 0px;--padding-root:4px 30px 4px 30px;--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px;--width:700px;--max-width:min(100%, 700px)">
+                    <span class="_1untytp0"><span
+                        style="color:#ffffff;--font-size:16px;--mobile-font-size:16px"><strong>Tyler Beauchamp
+                        </strong></span></span><span class="_1untytp0"><span>⭐️⭐️⭐️⭐️⭐️</span></span>
+                  </p>
+                  <p class="slate-p _1vo7q450"
+                    style="--padding:4px 0px 4px 0px;--padding-root:4px 30px 4px 30px;--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px;--width:700px;--max-width:min(100%, 700px)">
+                    <span class="_1untytp0"><span style="color:#ffffff;--font-size:13px;--mobile-font-size:13px">Med
+                        Student</span></span>
+                  </p>
+                </div>
+              </div>
+              <div class="slate-column_item _122mapi0"
+                style="--width:33.333%;--width-float:0.33333;--gap-total-width:calc(var(--gap) * (var(--num-children) - 1));--gap-mobile-total-width:calc(var(--gap-mobile) * (var(--num-children) - 1))">
+                <div role="none"
+                  class="_1bgwy4x2 card slate-container scale-in-grow animated-block-initial _1bgwy4x9 _1bgwy4x0"
+                  style="--padding:20px 25px 20px 25px;--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px;--min-height:auto;--width:700px;--max-width:min(100%, 700px);--overflow:clip;--border-radius:10px 10px 10px 10px;--box-shadow:0px 4px 6px -2px #10182808, 0px 12px 16px -4px #10182814;background:rgba(35, 35, 35, 1)">
+                  <p class="slate-p _1vo7q450"
+                    style="--padding:4px 0px 4px 0px;--padding-root:4px 30px 4px 30px;--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px;--width:700px;--max-width:min(100%, 700px)">
+                    <span class="_1untytp0"><span style="color:#ffffff">I really enjoy my Anki Remote, and the
+                        customization it offers as far as button layout. Also, </span></span><span
+                      class="_1untytp0"><span style="background:#F7CC5C;color:#000000"><strong>compared to the other
+                          ones my classmates use, the battery life is far superior too. </strong></span></span>
+                  </p>
+                  <div class="slate-divider c7sewk0"
+                    style="--width:700px;--max-width:min(100%, 700px);--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px">
+                    <hr contenteditable="false" class="c7sewk1">
+                  </div>
+                  <p class="slate-p _1vo7q450"
+                    style="--padding:4px 0px 4px 0px;--padding-root:4px 30px 4px 30px;--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px;--width:700px;--max-width:min(100%, 700px)">
+                    <span class="_1untytp0"><span
+                        style="color:#ffffff;--font-size:16px;--mobile-font-size:16px"><strong>Jacob Parker
+                        </strong></span></span><span class="_1untytp0"><span>⭐️⭐️⭐️⭐️⭐️</span></span>
+                  </p>
+                  <p class="slate-p _1vo7q450"
+                    style="--padding:4px 0px 4px 0px;--padding-root:4px 30px 4px 30px;--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px;--width:700px;--max-width:min(100%, 700px)">
+                    <span class="_1untytp0"><span style="color:#ffffff;--font-size:13px;--mobile-font-size:13px">Med
+                        Student</span></span>
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="slate-column _1j76um0"
+          style="width:1000px;max-width:min(100%, 1000px);--padding:20px 0px 20px 0px;--padding-root:20px 30px 20px 30px;--padding-mobile:5px 0px 5px 0px;--padding-root-mobile:5px 30px 5px 30px;--margin:0px 0px 0px 0px;--gap:30px;--gap-mobile:16px;--gap-mobile-vertical:10px;--border-radius:0px 0px 0px 0px;--box-shadow:none">
+          <div class="_1j76um1">
+            <div class="_1j76umc" style="--min-height:auto;--width:1000px;--column-width:1000px;--num-children:3">
+              <div class="slate-column_item _122mapi0"
+                style="--width:33.333%;--width-float:0.33333;--gap-total-width:calc(var(--gap) * (var(--num-children) - 1));--gap-mobile-total-width:calc(var(--gap-mobile) * (var(--num-children) - 1))">
+                <div role="none"
+                  class="_1bgwy4x2 card slate-container scale-in-grow animated-block-initial _1bgwy4x9 _1bgwy4x0"
+                  style="--padding:20px 25px 20px 25px;--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px;--min-height:auto;--width:700px;--max-width:min(100%, 700px);--overflow:clip;--border-radius:10px 10px 10px 10px;--box-shadow:0px 4px 6px -2px #10182808, 0px 12px 16px -4px #10182814;background:rgba(35, 35, 35, 1)">
+                  <p class="slate-p _1vo7q450"
+                    style="--padding:4px 0px 4px 0px;--padding-root:4px 30px 4px 30px;--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px;--width:700px;--max-width:min(100%, 700px)">
+                    <span class="_1untytp0"><span style="background:#F7CC5C;color:#000000"><strong>I've been using
+                          the anki remote and loving it!</strong></span></span>
+                  </p>
+                  <div class="slate-divider c7sewk0"
+                    style="--width:700px;--max-width:min(100%, 700px);--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px">
+                    <hr contenteditable="false" class="c7sewk1">
+                  </div>
+                  <p class="slate-p _1vo7q450"
+                    style="--padding:4px 0px 4px 0px;--padding-root:4px 30px 4px 30px;--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px;--width:700px;--max-width:min(100%, 700px)">
+                    <span class="_1untytp0"><span
+                        style="color:#ffffff;--font-size:16px;--mobile-font-size:16px"><strong>Sam Dienel
+                        </strong></span></span><span class="_1untytp0"><span>⭐️⭐️⭐️⭐️⭐️</span></span>
+                  </p>
+                  <p class="slate-p _1vo7q450"
+                    style="--padding:4px 0px 4px 0px;--padding-root:4px 30px 4px 30px;--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px;--width:700px;--max-width:min(100%, 700px)">
+                    <span class="_1untytp0"><span style="color:#ffffff;--font-size:13px;--mobile-font-size:13px">Med
+                        Student</span></span>
+                  </p>
+                </div>
+              </div>
+              <div class="slate-column_item _122mapi0"
+                style="--width:33.333%;--width-float:0.33333;--gap-total-width:calc(var(--gap) * (var(--num-children) - 1));--gap-mobile-total-width:calc(var(--gap-mobile) * (var(--num-children) - 1))">
+                <div role="none"
+                  class="_1bgwy4x2 card slate-container scale-in-grow animated-block-initial _1bgwy4x9 _1bgwy4x0"
+                  style="--padding:20px 25px 20px 25px;--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px;--min-height:auto;--width:700px;--max-width:min(100%, 700px);--overflow:clip;--border-radius:10px 10px 10px 10px;--box-shadow:0px 4px 6px -2px #10182808, 0px 12px 16px -4px #10182814;background:rgba(35, 35, 35, 1)">
+                  <p class="slate-p _1vo7q450"
+                    style="--padding:4px 0px 4px 0px;--padding-root:4px 30px 4px 30px;--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px;--width:700px;--max-width:min(100%, 700px)">
+                    <span class="_1untytp0"><span style="background:#F7CC5C;color:#000000"><strong>It's amazing. I
+                          love it!</strong></span></span>
+                  </p>
+                  <div class="slate-divider c7sewk0"
+                    style="--width:700px;--max-width:min(100%, 700px);--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px">
+                    <hr contenteditable="false" class="c7sewk1">
+                  </div>
+                  <p class="slate-p _1vo7q450"
+                    style="--padding:4px 0px 4px 0px;--padding-root:4px 30px 4px 30px;--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px;--width:700px;--max-width:min(100%, 700px)">
+                    <span class="_1untytp0"><span
+                        style="color:#ffffff;--font-size:16px;--mobile-font-size:16px"><strong>Emily Casteen
+                        </strong></span></span><span class="_1untytp0"><span>⭐️⭐️⭐️⭐️⭐️</span></span>
+                  </p>
+                  <p class="slate-p _1vo7q450"
+                    style="--padding:4px 0px 4px 0px;--padding-root:4px 30px 4px 30px;--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px;--width:700px;--max-width:min(100%, 700px)">
+                    <span class="_1untytp0"><span style="color:#ffffff;--font-size:13px;--mobile-font-size:13px">Med
+                        Student</span></span>
+                  </p>
+                </div>
+              </div>
+              <div class="slate-column_item _122mapi0"
+                style="--width:33.333%;--width-float:0.33333;--gap-total-width:calc(var(--gap) * (var(--num-children) - 1));--gap-mobile-total-width:calc(var(--gap-mobile) * (var(--num-children) - 1))">
+                <div role="none"
+                  class="_1bgwy4x2 card slate-container scale-in-grow animated-block-initial _1bgwy4x9 _1bgwy4x0"
+                  style="--padding:20px 25px 20px 25px;--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px;--min-height:auto;--width:700px;--max-width:min(100%, 700px);--overflow:clip;--border-radius:10px 10px 10px 10px;--box-shadow:0px 4px 6px -2px #10182808, 0px 12px 16px -4px #10182814;background:rgba(35, 35, 35, 1)">
+                  <p class="slate-p _1vo7q450"
+                    style="--padding:4px 0px 4px 0px;--padding-root:4px 30px 4px 30px;--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px;--width:700px;--max-width:min(100%, 700px)">
+                    <span class="_1untytp0"><span style="background:#F7CC5C;color:#000000"><strong>The Anki remote is
+                          badass and a lot of fun to use.</strong></span></span>
+                  </p>
+                  <div class="slate-divider c7sewk0"
+                    style="--width:700px;--max-width:min(100%, 700px);--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px">
+                    <hr contenteditable="false" class="c7sewk1">
+                  </div>
+                  <p class="slate-p _1vo7q450"
+                    style="--padding:4px 0px 4px 0px;--padding-root:4px 30px 4px 30px;--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px;--width:700px;--max-width:min(100%, 700px)">
+                    <span class="_1untytp0"><span
+                        style="color:#ffffff;--font-size:16px;--mobile-font-size:16px"><strong>Daniel Prasca
+                        </strong></span></span><span class="_1untytp0"><span>⭐️⭐️⭐️⭐️⭐️</span></span>
+                  </p>
+                  <p class="slate-p _1vo7q450"
+                    style="--padding:4px 0px 4px 0px;--padding-root:4px 30px 4px 30px;--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px;--width:700px;--max-width:min(100%, 700px)">
+                    <span class="_1untytp0"><span style="color:#ffffff;--font-size:13px;--mobile-font-size:13px">Med
+                        Student</span></span>
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <p class="slate-p _1vo7q450"
+          style="--padding:4px 0px 4px 0px;--padding-root:4px 30px 4px 30px;--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px;--width:700px;--max-width:min(100%, 700px)">
+          <span class="_1untytp0"></span>
+        </p>
+        <div class="slate-button scale-in-grow animated-block-initial _1paom1l0"
+          style="--width:700px;--max-width:min(100%, 700px);--horizontal-alignment:center;--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px;--border-radius:999px 999px 999px 999px;--box-shadow:0 10px 20px -10px #6E79D6">
+          <a href="https://shop.ankiremote.com/products/anki-remote" rel="noreferrer"><button
+              class="_1paom1l4 _1paom1l1 _1paom1l2" style="background:#23CFA4;color:#ffffff" type="button"><span
+                class="_1untytp0"><strong>Buy Now</strong></span></button></a>
+        </div>
+        <p class="slate-p _1vo7q450"
+          style="--padding:4px 0px 4px 0px;--padding-root:4px 30px 4px 30px;--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px;--width:700px;--max-width:min(100%, 700px)">
+          <span class="_1untytp0"></span>
+        </p>
+      </div>
+      <div role="none" class="_1bgwy4x2 slate-container _1bgwy4x9 _1bgwy4x0"
+        style="--padding:20px 25px 20px 25px;--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px;--min-height:auto;--width:100%;--max-width:100%;--overflow:clip;--border-radius:0px 0px 0px 0px;--box-shadow:none;background:var(--background)">
+        <div role="none" class="_1bgwy4x2 _1bgwy4x4 slate-container _1bgwy4x9 _1bgwy4x0"
+          style="--padding:20px 25px 20px 25px;--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px;--min-height:1139.953125px;--width:900px;--max-width:min(100%, 900px);--overflow:clip;--border-radius:0px 0px 0px 0px;--box-shadow:none">
+          <h2 class="slate-h2 fade-in animated-block-initial ohgk4r0 ohgk4r2"
+            style="--padding:8px 0px 8px 0px;--padding-root:8px 30px 8px 30px;--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px;--width:500px;--max-width:min(100%, 700px);text-align:center">
+            <span class="_1untytp0"><span style="color:#000000">Best Anki Controller</span></span>
+          </h2>
+          <div role="none" class="_1bgwy4x2 slate-container _1bgwy4x9 _1bgwy4x0"
+            style="--padding:20px 25px 20px 25px;--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px;--min-height:auto;--width:800px;--max-width:min(100%, 800px);--overflow:clip;--border-radius:0px 0px 0px 0px;--box-shadow:none;background:var(--background)">
+            <div class="slate-column _1j76um0"
+              style="width:700px;max-width:min(100%, 700px);--padding:20px 0px 20px 0px;--padding-root:20px 30px 20px 30px;--padding-mobile:5px 0px 5px 0px;--padding-root-mobile:5px 30px 5px 30px;--margin:0px 0px 0px 0px;--gap:30px;--gap-mobile:16px;--gap-mobile-vertical:10px;--border-radius:0px 0px 0px 0px;--box-shadow:none">
+              <div class="_1j76um1">
+                <div class="_1j76umc" style="--min-height:auto;--width:700px;--column-width:700px;--num-children:2">
+                  <div class="slate-column_item _122mapi0"
+                    style="--width:50%;--width-float:0.5;--gap-total-width:calc(var(--gap) * (var(--num-children) - 1));--gap-mobile-total-width:calc(var(--gap-mobile) * (var(--num-children) - 1))">
+                    <h2 class="slate-h2 slide-in-up animated-block-initial ohgk4r0 ohgk4r2"
+                      style="--padding:8px 0px 8px 0px;--padding-root:8px 30px 8px 30px;--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px;--width:700px;--max-width:min(100%, 700px);text-align:center">
+                      <span class="_1untytp0"><span style="color:#F54B94">Before</span></span>
+                    </h2>
+                    <div role="none"
+                      class="_1bgwy4x2 _1bgwy4x4 card slate-container slide-in-up animated-block-initial _1bgwy4x9 _1bgwy4x0"
+                      style="--padding:20px 25px 20px 25px;--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px;--min-height:auto;--width:700px;--max-width:min(100%, 700px);--overflow:clip;--border-radius:10px 10px 10px 10px;--box-shadow:0px 4px 6px -2px #10182808, 0px 12px 16px -4px #10182814;background:linear-gradient(180deg, #facfcf 0%, #facfcf 100%)">
+                      <div class="slate-img _10w3u1b0"
+                        style="justify-content:center;--max-width:min(100%, 700px);--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px">
+                        <div class="_10w3u1b1"
+                          style="--width:286px;--height:274.9304897314376px;--aspect-ratio:286 / 274.9304897314376;overflow:hidden;--border-radius:0px 0px 0px 0px;--box-shadow:none;position:relative">
+                          <div contenteditable="false"><img alt="" loading="lazy" width="286" height="275"
+                              decoding="async" data-nimg="1" class="_10w3u1b2" style="color:transparent"
+                              srcset="https://image.typedream.com/cdn-cgi/image/width=384,format=auto,fit=scale-down,quality=100/https://api.typedream.com/v0/document/public/997a001b-13f3-4394-8731-4d09a4d9e94d/2QJUgijNKcMmkJH04jfSWqz9Z6U_Screen_Shot_2023-05-25_at_11_19_24_PM-transformed.png 1x, https://image.typedream.com/cdn-cgi/image/width=640,format=auto,fit=scale-down,quality=100/https://api.typedream.com/v0/document/public/997a001b-13f3-4394-8731-4d09a4d9e94d/2QJUgijNKcMmkJH04jfSWqz9Z6U_Screen_Shot_2023-05-25_at_11_19_24_PM-transformed.png 2x"
+                              src="https://image.typedream.com/cdn-cgi/image/width=640,format=auto,fit=scale-down,quality=100/https://api.typedream.com/v0/document/public/997a001b-13f3-4394-8731-4d09a4d9e94d/2QJUgijNKcMmkJH04jfSWqz9Z6U_Screen_Shot_2023-05-25_at_11_19_24_PM-transformed.png">
+                          </div>
+                        </div>
+                      </div>
+                      <p class="slate-p _1vo7q450"
+                        style="--padding:4px 0px 4px 0px;--padding-root:4px 30px 4px 30px;--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px;--width:700px;--max-width:min(100%, 700px)">
+                        <span class="_1untytp0"></span>
+                      </p>
+                      <p class="slate-p _1vo7q450"
+                        style="--padding:4px 0px 4px 0px;--padding-root:4px 30px 4px 30px;--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px;--width:700px;--max-width:min(100%, 700px)">
+                        <span class="_1untytp0"><span style="color:#F32E60">❌</span></span><span class="_1untytp0"> Your
+                          hand has to be </span><span class="_1untytp0"><span style="color:#000000"><strong>glued to
+                              your computer</strong></span></span>
+                      </p>
+                      <p class="slate-p _1vo7q450"
+                        style="--padding:4px 0px 4px 0px;--padding-root:4px 30px 4px 30px;--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px;--width:700px;--max-width:min(100%, 700px)">
+                        <span class="_1untytp0">❌ </span><span class="_1untytp0"><span
+                            style="color:#000000"><strong>Hours of hunching</strong></span></span><span
+                          class="_1untytp0"> over your computer</span>
+                      </p>
+                      <p class="slate-p _1vo7q450"
+                        style="--padding:4px 0px 4px 0px;--padding-root:4px 30px 4px 30px;--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px;--width:700px;--max-width:min(100%, 700px)">
+                        <span class="_1untytp0">❌ </span><span class="_1untytp0">Constantly </span><span
+                          class="_1untytp0"><span style="color:#000000"><strong>smashing your expensive
+                              keyboard</strong></span></span><span class="_1untytp0"> keys</span>
+                      </p>
+                      <p class="slate-p _1vo7q450"
+                        style="--padding:4px 0px 4px 0px;--padding-root:4px 30px 4px 30px;--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px;--width:700px;--max-width:min(100%, 700px)">
+                        <span class="_1untytp0">❌ </span><span class="_1untytp0">Risk of </span><span
+                          class="_1untytp0"><span style="color:var(--text-sharp)"><strong>carpal
+                              tunnel</strong></span></span><span class="_1untytp0"><strong> </strong></span><span
+                          class="_1untytp0">(Our future surgeons can't be getting carpal tunnel) </span>
+                      </p>
+                    </div>
+                  </div>
+                  <div class="slate-column_item _122mapi0"
+                    style="--width:50%;--width-float:0.5;--gap-total-width:calc(var(--gap) * (var(--num-children) - 1));--gap-mobile-total-width:calc(var(--gap-mobile) * (var(--num-children) - 1))">
+                    <h2 class="slate-h2 slide-in-up animated-block-initial ohgk4r0 ohgk4r2"
+                      style="--padding:8px 0px 8px 0px;--padding-root:8px 30px 8px 30px;--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px;--width:700px;--max-width:min(100%, 700px);text-align:center">
+                      <span class="_1untytp0"><span style="color:#23CFA4">After</span></span>
+                    </h2>
+                    <div role="none"
+                      class="_1bgwy4x2 _1bgwy4x4 card slate-container slide-in-up animated-block-initial _1bgwy4x9 _1bgwy4x0"
+                      style="--padding:20px 25px 20px 25px;--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px;--min-height:auto;--width:700px;--max-width:min(100%, 700px);--overflow:clip;--border-radius:10px 10px 10px 10px;--box-shadow:0px 4px 6px -2px #10182808, 0px 12px 16px -4px #10182814;background:linear-gradient(180deg, #C1F7CF 0%, #C1F7CF 100%)">
+                      <div class="slate-img _10w3u1b0"
+                        style="justify-content:center;--max-width:min(100%, 700px);--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px">
+                        <div class="_10w3u1b1"
+                          style="--width:267.36065331304934px;--height:271.9576384112791px;--aspect-ratio:267.36065331304934 / 271.9576384112791;overflow:hidden;--border-radius:0px 0px 0px 0px;--box-shadow:none;position:relative">
+                          <div contenteditable="false"><img alt="" loading="lazy" width="267" height="272"
+                              decoding="async" data-nimg="1" class="_10w3u1b2" style="color:transparent"
+                              srcset="https://image.typedream.com/cdn-cgi/image/width=384,format=auto,fit=scale-down,quality=100/https://api.typedream.com/v0/document/public/997a001b-13f3-4394-8731-4d09a4d9e94d/2QJUAsWHqXYDVte4asvIusA8evI_anki_on_couch_copy.jpeg 1x, https://image.typedream.com/cdn-cgi/image/width=640,format=auto,fit=scale-down,quality=100/https://api.typedream.com/v0/document/public/997a001b-13f3-4394-8731-4d09a4d9e94d/2QJUAsWHqXYDVte4asvIusA8evI_anki_on_couch_copy.jpeg 2x"
+                              src="https://image.typedream.com/cdn-cgi/image/width=640,format=auto,fit=scale-down,quality=100/https://api.typedream.com/v0/document/public/997a001b-13f3-4394-8731-4d09a4d9e94d/2QJUAsWHqXYDVte4asvIusA8evI_anki_on_couch_copy.jpeg">
+                          </div>
+                        </div>
+                      </div>
+                      <p class="slate-p _1vo7q450"
+                        style="--padding:4px 0px 4px 0px;--padding-root:4px 30px 4px 30px;--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px;--width:700px;--max-width:min(100%, 700px)">
+                        <span class="_1untytp0"></span>
+                      </p>
+                      <p class="slate-p _1vo7q450"
+                        style="--padding:4px 0px 4px 0px;--padding-root:4px 30px 4px 30px;--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px;--width:700px;--max-width:min(100%, 700px)">
+                        <span class="_1untytp0">✅ </span><span class="_1untytp0"><strong>Anki from any
+                            position</strong></span><span class="_1untytp0"> (standing at your counter, lying on your
+                          couch, walking on a treadmill)</span>
+                      </p>
+                      <p class="slate-p _1vo7q450"
+                        style="--padding:4px 0px 4px 0px;--padding-root:4px 30px 4px 30px;--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px;--width:700px;--max-width:min(100%, 700px)">
+                        <span class="_1untytp0">✅ </span><span class="_1untytp0">Less fatigue for your hand, letting you
+                        </span><span class="_1untytp0"><strong>study for longer</strong></span><span
+                          class="_1untytp0">.</span>
+                      </p>
+                      <p class="slate-p _1vo7q450"
+                        style="--padding:4px 0px 4px 0px;--padding-root:4px 30px 4px 30px;--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px;--width:700px;--max-width:min(100%, 700px)">
+                        <span class="_1untytp0">✅ </span><span class="_1untytp0"><strong>Faster to
+                            move</strong></span><span class="_1untytp0"> just your thumb than use all of your
+                          fingers.</span>
+                      </p>
+                      <p class="slate-p _1vo7q450"
+                        style="--padding:4px 0px 4px 0px;--padding-root:4px 30px 4px 30px;--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px;--width:700px;--max-width:min(100%, 700px)">
+                        <span class="_1untytp0">✅ </span><span class="_1untytp0"><strong>Ergonomic</strong></span><span
+                          class="_1untytp0"> hand position reduces the risk of carpal tunnel</span>
+                      </p>
+                      <p class="slate-p _1vo7q450"
+                        style="--padding:4px 0px 4px 0px;--padding-root:4px 30px 4px 30px;--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px;--width:700px;--max-width:min(100%, 700px)">
+                        <span class="_1untytp0">✅ </span><span class="_1untytp0"><strong>Prevent
+                            replacing</strong></span><span class="_1untytp0"> your laptop keyboard</span>
+                      </p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <p class="slate-p _1vo7q450"
+              style="--padding:4px 0px 4px 0px;--padding-root:4px 30px 4px 30px;--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px;--width:700px;--max-width:min(100%, 700px);text-align:left">
+              <span class="_1untytp0"></span>
+            </p>
+            <p class="slate-p _1vo7q450"
+              style="--padding:4px 0px 4px 0px;--padding-root:4px 30px 4px 30px;--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px;--width:700px;--max-width:min(100%, 700px);text-align:center">
+              <span class="_1untytp0"><span
+                  style="color:var(--text-sharp);--font-size:20px;--mobile-font-size:16px;--line-height:1.4;--mobile-line-height:21px">The
+                  Anki Controller is the best way to Anki for beginners and experts.</span></span>
+            </p>
+            <p class="slate-p _1vo7q450"
+              style="--padding:4px 0px 4px 0px;--padding-root:4px 30px 4px 30px;--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px;--width:700px;--max-width:min(100%, 700px)">
+              <span class="_1untytp0"></span>
+            </p>
+            <p class="slate-p _1vo7q450"
+              style="--padding:4px 0px 4px 0px;--padding-root:4px 30px 4px 30px;--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px;--width:700px;--max-width:min(100%, 700px)">
+              <span class="_1untytp0">The Anki Controller is designed to make sure you finish your Anki cards every day.
+                With it's instant setup, ergonomic design, and easy-to-customize add-on, the Anki Controller has
+                become a must-have for most medical students and students studying for the MCAT, PANCE, or other
+                exams.</span>
+            </p>
+            <div class="slate-button scale-in-grow animated-block-initial _1paom1l0"
+              style="--width:700px;--max-width:min(100%, 700px);--horizontal-alignment:center;--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px;--border-radius:999px 999px 999px 999px;--box-shadow:0 10px 20px -10px #6E79D6">
+              <a href="https://shop.ankiremote.com/products/anki-remote" rel="noreferrer"><button
+                  class="_1paom1l4 _1paom1l1 _1paom1l2" style="background:#23CFA4;color:#ffffff" type="button"><span
+                    class="_1untytp0"><strong>Get Your Anki Remote</strong></span></button></a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div role="none" class="_1bgwy4x2 _1bgwy4x5 slate-container _1bgwy4x9 _1bgwy4x0"
+        style="--padding:20px 25px 20px 25px;--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px;--min-height:437.5px;--width:100%;--max-width:100%;--overflow:clip;--border-radius:0px 0px 0px 0px;--box-shadow:none">
+        <h1 class="slate-h1 slide-in-up animated-block-initial ohgk4r0 ohgk4r1"
+          style="--padding:8px 0px 8px 0px;--padding-root:8px 30px 8px 30px;--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px;--width:600px;--max-width:min(100%, 700px);text-align:center">
+          <span class="_1untytp0"><span>Start studying with the </span></span><span class="_1untytp0"><span
+              style="color:#9D8EEE"><span
+                style="background-image:linear-gradient(135deg, #CB5EEE 0%, #4BE1EC 100%);background-clip:text;-webkit-background-clip:text;-webkit-text-fill-color:transparent;-webkit-box-decoration-break:clone;background-repeat:no-repeat;margin-right:-0.2em;padding-right:0.2em">Anki
+                Remote</span></span></span><span class="_1untytp0"><span style="color:#B664B0"><span
+                style="background-image:linear-gradient(135deg, #6699FF 0%, #FF3366 100%);background-clip:text;-webkit-background-clip:text;-webkit-text-fill-color:transparent;-webkit-box-decoration-break:clone;background-repeat:no-repeat;margin-right:-0.2em;padding-right:0.2em">
+              </span></span></span>
+        </h1>
+        <p class="slate-p slide-in-left animated-block-initial _1vo7q450"
+          style="--padding:4px 0px 4px 0px;--padding-root:4px 30px 4px 30px;--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px;--width:700px;--max-width:min(100%, 700px);text-align:center">
+          <span class="_1untytp0"><span
+              style="color:var(--text-light);--font-size:20px;--mobile-font-size:16px;--line-height:1.4;--mobile-line-height:21px">There
+              is only one place to get an</span></span><span class="_1untytp0"><span
+              style="color:var(--text-light);--font-size:20px;--mobile-font-size:16px;--line-height:1.4;--mobile-line-height:21px"><strong>
+                Anki Remote</strong></span></span><span class="_1untytp0"><span
+              style="color:var(--text-light);--font-size:20px;--mobile-font-size:16px;--line-height:1.4;--mobile-line-height:21px">.
+              You can call it an Anki Clicker or Anki Controller if you must. Just see how one purchase can completely
+              change your studying experience. </span></span>
+        </p>
+        <p class="slate-p _1vo7q450"
+          style="--padding:4px 0px 4px 0px;--padding-root:4px 30px 4px 30px;--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px;--width:700px;--max-width:min(100%, 700px)">
+          <span class="_1untytp0"></span>
+        </p>
+        <div class="slate-button slide-in-up animated-block-initial _1paom1l0"
+          style="--width:700px;--max-width:min(100%, 700px);--horizontal-alignment:center;--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px;--border-radius:999px 999px 999px 999px;--box-shadow:0 10px 20px -10px #6E79D6">
+          <a href="https://shop.ankiremote.com/products/anki-remote" rel="noreferrer" target="_blank"><button
+              class="_1paom1l4 _1paom1l1 _1paom1l2" style="background:#23CFA4;color:#ffffff" type="button"><span
+                class="_1untytp0"><strong>Buy Now</strong></span></button></a>
+        </div>
+        <div class="slate-spacer r2ud8k0"
+          style="height:50.000003814697266px;width:700px;max-width:min(100%, 700px);--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px">
+        </div>
+      </div>
+      <div role="none" class="_1bgwy4x2 slate-container _1bgwy4x9 _1bgwy4x0"
+        style="--padding:20px 25px 20px 25px;--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px;--min-height:auto;--width:100%;--max-width:100%;--overflow:clip;--border-radius:0px 0px 0px 0px;--box-shadow:none;background:#000000">
+        <div class="slate-column _1j76um0"
+          style="width:1200px;max-width:min(100%, 1200px);--padding:20px 0px 20px 0px;--padding-root:20px 30px 20px 30px;--padding-mobile:5px 0px 5px 0px;--padding-root-mobile:5px 30px 5px 30px;--margin:0px 0px 0px 0px;--gap:30px;--gap-mobile:16px;--gap-mobile-vertical:10px;--border-radius:0px 0px 0px 0px;--box-shadow:none">
+          <div class="_1j76um1">
+            <div class="_1j76umc _1j76um8"
+              style="--min-height:auto;--width:1200px;--column-width:1200px;--num-children:3">
+              <div class="slate-column_item _122mapi0"
+                style="--width:66.72922636103154%;--width-float:0.6672922636103154;--gap-total-width:calc(var(--gap) * (var(--num-children) - 1));--gap-mobile-total-width:calc(var(--gap-mobile) * (var(--num-children) - 1))">
+                <div class="slate-img _10w3u1b0"
+                  style="justify-content:flex-start;--max-width:min(100%, 700px);--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px">
+                  <a href="/" class="_10w3u1b4">
+                    <div class="_10w3u1b1"
+                      style="--width:159.1126644736843px;--height:62.98209635416667px;--aspect-ratio:159.1126644736843 / 62.98209635416667;overflow:hidden;--border-radius:0px 0px 0px 0px;--box-shadow:none;position:relative">
+                      <div contenteditable="false"><img alt="anki controller and anki remote" loading="lazy" width="159"
+                          height="63" decoding="async" data-nimg="1" class="_10w3u1b2" style="color:transparent"
+                          srcset="https://image.typedream.com/cdn-cgi/image/width=256,format=auto,fit=scale-down,quality=100/https://api.typedream.com/v0/document/public/997a001b-13f3-4394-8731-4d09a4d9e94d/2QNkLy1RAd24x2sv67wJp5poILU_white_anki_remote_logo.png 1x, https://image.typedream.com/cdn-cgi/image/width=384,format=auto,fit=scale-down,quality=100/https://api.typedream.com/v0/document/public/997a001b-13f3-4394-8731-4d09a4d9e94d/2QNkLy1RAd24x2sv67wJp5poILU_white_anki_remote_logo.png 2x"
+                          src="https://image.typedream.com/cdn-cgi/image/width=384,format=auto,fit=scale-down,quality=100/https://api.typedream.com/v0/document/public/997a001b-13f3-4394-8731-4d09a4d9e94d/2QNkLy1RAd24x2sv67wJp5poILU_white_anki_remote_logo.png">
+                      </div>
+                    </div>
+                  </a>
+                </div>
+                <div class="slate-spacer r2ud8k0"
+                  style="height:19px;width:700px;max-width:min(100%, 700px);--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px">
+                </div>
+                <p class="slate-p _1vo7q450"
+                  style="--padding:4px 0px 4px 0px;--padding-root:4px 30px 4px 30px;--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px;--width:700px;--max-width:min(100%, 700px)">
+                  <span class="_1untytp0"><span style="color:#ffffff"><strong>We make Anki </strong></span></span><span
+                    class="_1untytp0"><span style="color:#9D8EEE"><span
+                        style="background-image:linear-gradient(135deg, #CB5EEE 0%, #4BE1EC 100%);background-clip:text;-webkit-background-clip:text;-webkit-text-fill-color:transparent;-webkit-box-decoration-break:clone;background-repeat:no-repeat;margin-right:-0.2em;padding-right:0.2em"><strong>fast
+                          and fun</strong></span></span></span><span class="_1untytp0"><span
+                      style="color:#ffffff"><strong>.</strong></span></span>
+                </p>
+                <div class="slate-divider c7sewk0"
+                  style="--width:700px;--max-width:min(100%, 700px);--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px">
+                  <hr contenteditable="false" class="c7sewk1">
+                </div>
+              </div>
+              <div class="slate-column_item _122mapi0"
+                style="--width:16.268736251694467%;--width-float:0.16268736251694468;--gap-total-width:calc(var(--gap) * (var(--num-children) - 1));--gap-mobile-total-width:calc(var(--gap-mobile) * (var(--num-children) - 1))">
+                <p class="slate-p _1vo7q450"
+                  style="--padding:4px 0px 4px 0px;--padding-root:4px 30px 4px 30px;--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px;--width:700px;--max-width:min(100%, 700px)">
+                  <span class="_1untytp0"><span style="color:#ffffff"><strong>Product</strong></span></span>
+                </p>
+                <p class="slate-p _1vo7q450"
+                  style="--padding:4px 0px 4px 0px;--padding-root:4px 30px 4px 30px;--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px;--width:700px;--max-width:min(100%, 700px)">
+                  <span class="_1untytp0"></span><a href="https://www.ankiremote.com/" rel="noreferrer"
+                    class="slate-a yk4y7v0"><span class="_1untytp0"><span
+                        style="color:linear-gradient(180deg, #E3E5F0 0%, #E3E5F0 100%)"><span
+                          style="background-image:linear-gradient(180deg, #E3E5F0 0%, #E3E5F0 100%);background-clip:text;-webkit-background-clip:text;-webkit-text-fill-color:transparent;-webkit-box-decoration-break:clone;background-repeat:no-repeat;margin-right:-0.2em;padding-right:0.2em">Home</span></span></span></a><span
+                    class="_1untytp0"></span>
+                </p>
+                <p class="slate-p _1vo7q450"
+                  style="--padding:4px 0px 4px 0px;--padding-root:4px 30px 4px 30px;--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px;--width:700px;--max-width:min(100%, 700px)">
+                  <span class="_1untytp0"></span><a href="/our-focus" class="slate-a yk4y7v0"><span
+                      class="_1untytp0"><span style="color:linear-gradient(180deg, #E3E5F0 0%, #E3E5F0 100%)"><span
+                          style="background-image:linear-gradient(180deg, #E3E5F0 0%, #E3E5F0 100%);background-clip:text;-webkit-background-clip:text;-webkit-text-fill-color:transparent;-webkit-box-decoration-break:clone;background-repeat:no-repeat;margin-right:-0.2em;padding-right:0.2em">Our
+                          Focus</span></span></span></a><span class="_1untytp0"></span>
+                </p>
+                <p class="slate-p _1vo7q450"
+                  style="--padding:4px 0px 4px 0px;--padding-root:4px 30px 4px 30px;--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px;--width:700px;--max-width:min(100%, 700px)">
+                  <span class="_1untytp0"></span><a href="/faq" class="slate-a yk4y7v0"><span class="_1untytp0"><span
+                        style="color:linear-gradient(180deg, #E3E5F0 0%, #E3E5F0 100%)"><span
+                          style="background-image:linear-gradient(180deg, #E3E5F0 0%, #E3E5F0 100%);background-clip:text;-webkit-background-clip:text;-webkit-text-fill-color:transparent;-webkit-box-decoration-break:clone;background-repeat:no-repeat;margin-right:-0.2em;padding-right:0.2em">FAQ</span></span></span></a><span
+                    class="_1untytp0"></span>
+                </p>
+                <p class="slate-p _1vo7q450"
+                  style="--padding:4px 0px 4px 0px;--padding-root:4px 30px 4px 30px;--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px;--width:700px;--max-width:min(100%, 700px)">
+                  <span class="_1untytp0"></span><a href="/reviews" class="slate-a yk4y7v0"><span
+                      class="_1untytp0"><span style="color:linear-gradient(180deg, #E3E5F0 0%, #E3E5F0 100%)"><span
+                          style="background-image:linear-gradient(180deg, #E3E5F0 0%, #E3E5F0 100%);background-clip:text;-webkit-background-clip:text;-webkit-text-fill-color:transparent;-webkit-box-decoration-break:clone;background-repeat:no-repeat;margin-right:-0.2em;padding-right:0.2em">Reviews</span></span></span></a><span
+                    class="_1untytp0"></span>
+                </p>
+                <p class="slate-p _1vo7q450"
+                  style="--padding:4px 0px 4px 0px;--padding-root:4px 30px 4px 30px;--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px;--width:700px;--max-width:min(100%, 700px)">
+                  <span class="_1untytp0"></span><a href="https://shop.ankiremote.com/products/anki-remote"
+                    rel="noreferrer" target="_blank" class="slate-a yk4y7v0"><span class="_1untytp0"><span
+                        style="color:#ffffff">Pricing</span></span></a><span class="_1untytp0"></span>
+                </p>
+                <p class="slate-p _1vo7q450"
+                  style="--padding:4px 0px 4px 0px;--padding-root:4px 30px 4px 30px;--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px;--width:700px;--max-width:min(100%, 700px)">
+                  <span class="_1untytp0"></span><a href="/articles" class="slate-a yk4y7v0"><span
+                      class="_1untytp0"><span style="color:linear-gradient(180deg, #E3E5F0 0%, #E3E5F0 100%)"><span
+                          style="background-image:linear-gradient(180deg, #E3E5F0 0%, #E3E5F0 100%);background-clip:text;-webkit-background-clip:text;-webkit-text-fill-color:transparent;-webkit-box-decoration-break:clone;background-repeat:no-repeat;margin-right:-0.2em;padding-right:0.2em">Articles</span></span></span></a><span
+                    class="_1untytp0"></span>
+                </p>
+                <p class="slate-p _1vo7q450"
+                  style="--padding:4px 0px 4px 0px;--padding-root:4px 30px 4px 30px;--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px;--width:700px;--max-width:min(100%, 700px)">
+                  <span class="_1untytp0"></span><a href="/start-here" class="slate-a yk4y7v0"><span
+                      class="_1untytp0"><span style="color:linear-gradient(180deg, #E3E5F0 0%, #E3E5F0 100%)"><span
+                          style="background-image:linear-gradient(180deg, #E3E5F0 0%, #E3E5F0 100%);background-clip:text;-webkit-background-clip:text;-webkit-text-fill-color:transparent;-webkit-box-decoration-break:clone;background-repeat:no-repeat;margin-right:-0.2em;padding-right:0.2em">Anki
+                          Remote Setup</span></span></span></a><span class="_1untytp0"></span>
+                </p>
+                <p class="slate-p _1vo7q450"
+                  style="--padding:4px 0px 4px 0px;--padding-root:4px 30px 4px 30px;--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px;--width:700px;--max-width:min(100%, 700px)">
+                  <span class="_1untytp0"></span><a href="/group-discount-offer" class="slate-a yk4y7v0"><span
+                      class="_1untytp0"><span style="color:linear-gradient(180deg, #E3E5F0 0%, #E3E5F0 100%)"><span
+                          style="background-image:linear-gradient(180deg, #E3E5F0 0%, #E3E5F0 100%);background-clip:text;-webkit-background-clip:text;-webkit-text-fill-color:transparent;-webkit-box-decoration-break:clone;background-repeat:no-repeat;margin-right:-0.2em;padding-right:0.2em">Group
+                          Discount Order</span></span></span></a><span class="_1untytp0"></span>
+                </p>
+                <p class="slate-p _1vo7q450"
+                  style="--padding:4px 0px 4px 0px;--padding-root:4px 30px 4px 30px;--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px;--width:700px;--max-width:min(100%, 700px)">
+                  <span class="_1untytp0"></span><a href="/international-orders" class="slate-a yk4y7v0"><span
+                      class="_1untytp0"><span style="color:linear-gradient(180deg, #E3E5F0 0%, #E3E5F0 100%)"><span
+                          style="background-image:linear-gradient(180deg, #E3E5F0 0%, #E3E5F0 100%);background-clip:text;-webkit-background-clip:text;-webkit-text-fill-color:transparent;-webkit-box-decoration-break:clone;background-repeat:no-repeat;margin-right:-0.2em;padding-right:0.2em">International
+                          Shipping</span></span></span></a><span class="_1untytp0"></span>
+                </p>
+              </div>
+              <div class="slate-column_item _122mapi0"
+                style="--width:17.002037387274044%;--width-float:0.17002037387274044;--gap-total-width:calc(var(--gap) * (var(--num-children) - 1));--gap-mobile-total-width:calc(var(--gap-mobile) * (var(--num-children) - 1))">
+                <p class="slate-p _1vo7q450"
+                  style="--padding:4px 0px 4px 0px;--padding-root:4px 30px 4px 30px;--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px;--width:700px;--max-width:min(100%, 700px)">
+                  <span class="_1untytp0"><span style="color:#ffffff"><strong>Company</strong></span></span>
+                </p>
+                <p class="slate-p _1vo7q450"
+                  style="--padding:4px 0px 4px 0px;--padding-root:4px 30px 4px 30px;--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px;--width:700px;--max-width:min(100%, 700px)">
+                  <span class="_1untytp0"></span><a href="/resources" class="slate-a yk4y7v0"><span
+                      class="_1untytp0"><span style="color:linear-gradient(180deg, #E3E5F0 0%, #E3E5F0 100%)"><span
+                          style="background-image:linear-gradient(180deg, #E3E5F0 0%, #E3E5F0 100%);background-clip:text;-webkit-background-clip:text;-webkit-text-fill-color:transparent;-webkit-box-decoration-break:clone;background-repeat:no-repeat;margin-right:-0.2em;padding-right:0.2em">Free
+                          Resources</span></span></span></a><span class="_1untytp0"></span>
+                </p>
+                <p class="slate-p _1vo7q450"
+                  style="--padding:4px 0px 4px 0px;--padding-root:4px 30px 4px 30px;--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px;--width:700px;--max-width:min(100%, 700px)">
+                  <span class="_1untytp0"></span><a
+                    href="https://www.ankiremote.com/return-refund-and-replacement-policy" rel="noreferrer"
+                    class="slate-a yk4y7v0"><span class="_1untytp0"><span style="color:#ffffff">Return &amp; Refund
+                        Policy</span></span></a><span class="_1untytp0"></span>
+                </p>
+                <p class="slate-p _1vo7q450"
+                  style="--padding:4px 0px 4px 0px;--padding-root:4px 30px 4px 30px;--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px;--width:700px;--max-width:min(100%, 700px)">
+                  <span class="_1untytp0"></span><a href="https://www.ankiremote.com/anki-remote-privacy-policy"
+                    rel="noreferrer" class="slate-a yk4y7v0"><span class="_1untytp0"><span style="color:#ffffff">Privacy
+                        Policy</span></span></a><span class="_1untytp0"></span>
+                </p>
+                <p class="slate-p _1vo7q450"
+                  style="--padding:4px 0px 4px 0px;--padding-root:4px 30px 4px 30px;--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px;--width:700px;--max-width:min(100%, 700px)">
+                  <span class="_1untytp0"></span><a href="/contact-us" class="slate-a yk4y7v0"><span
+                      class="_1untytp0"><span style="color:linear-gradient(180deg, #E3E5F0 0%, #E3E5F0 100%)"><span
+                          style="background-image:linear-gradient(180deg, #E3E5F0 0%, #E3E5F0 100%);background-clip:text;-webkit-background-clip:text;-webkit-text-fill-color:transparent;-webkit-box-decoration-break:clone;background-repeat:no-repeat;margin-right:-0.2em;padding-right:0.2em">Contact
+                          Us</span></span></span></a><span class="_1untytp0"></span>
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <p class="slate-p _1vo7q450"
+          style="--padding:4px 0px 4px 0px;--padding-root:4px 30px 4px 30px;--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px;--width:1200px;--max-width:min(100%, 1200px)">
+          <span class="_1untytp0"><span style="color:#ffffff;--font-size:13px;--mobile-font-size:13px">Copyright © 2025
+              Study Tools LLC (Anki Remote). All rights reserve. Anki Remote is independent and not endorsed, sponsored,
+              or affiliated with Ankitects Pty Ltd or Ankiweb. Any mention of Anki is solely for descriptive purposes,
+              and no endorsement or sponsorship by Ankitects Pty Ltd is implied. Anki is a registered trademark of
+              Ankitects Pty Ltd.</span></span>
+        </p>
+        <div role="none" class="_1bgwy4x2 slate-container _1bgwy4x9 _1bgwy4x0"
+          style="--padding:20px 25px 20px 25px;--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px;--min-height:auto;--width:100%;--max-width:100%;--overflow:clip;--border-radius:0px 0px 0px 0px;--box-shadow:none;background:#000000">
+          <p class="slate-p _1vo7q450"
+            style="--padding:4px 0px 4px 0px;--padding-root:4px 30px 4px 30px;--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px;--width:700px;--max-width:min(100%, 700px);text-align:center">
+            <span class="_1untytp0"></span>
+          </p>
+        </div>
+      </div>
+      <p class="slate-p _1vo7q450"
+        style="--padding:4px 0px 4px 0px;--padding-root:4px 30px 4px 30px;--margin-top:0px;--margin-right:0px;--margin-bottom:0px;--margin-left:0px;--margin:0px 0px 0px 0px;--width:700px;--max-width:min(100%, 700px)">
+        <span class="_1untytp0"></span>
+      </p>
+    </div>
+    <!-- <noscript><iframe src="https://capi.ankiremote.com/ns.html?id=GTM-NHBV4XT" height="0" width="0"
+        style="display:none;visibility:hidden"></iframe></noscript> -->
+    <!-- -->
+    <!-- <meta name="fo-verify" content="1d1254e1-157f-4080-85df-d14e68e1d087" /> -->
+  </div>
+
+  <!-- <script>
+    const html = document.documentElement.outerHTML;
+    console.log(html);
+  </script> -->
+</body>
+
+</html>
